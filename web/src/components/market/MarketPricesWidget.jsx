@@ -36,6 +36,8 @@ const MarketPricesWidget = ({ districtId }) => {
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState(null);
   const [lastUpdated, setLastUpdated] = useState('');
+  const [isLive, setIsLive] = useState(false);
+  const [dataSource, setDataSource] = useState('');
 
   // Mandi Calculator State
   const [calcOpen, setCalcOpen] = useState(false);
@@ -44,12 +46,13 @@ const MarketPricesWidget = ({ districtId }) => {
   const [calcUnit, setCalcUnit] = useState('man'); // 'man' (મણ) or 'quintal' or 'kg'
   const [calcRate, setCalcRate] = useState('');
 
-  const fetchPrices = () => {
+  const fetchPrices = (forceRefresh = false) => {
     setIsLoading(true);
     setError(null);
 
     const params = {
       include_meta: true,
+      ...(forceRefresh ? { refresh: true } : {}),
       ...(selectedMandi !== 'all' ? { mandi: selectedMandi } : {}),
       ...(selectedCategory !== 'all' ? { category: selectedCategory } : {}),
       ...(searchQuery.trim() ? { crop: searchQuery.trim() } : {})
@@ -63,6 +66,8 @@ const MarketPricesWidget = ({ districtId }) => {
           if (res.data.mandis) setMandis(res.data.mandis);
           if (res.data.categories) setCategories(res.data.categories);
           setLastUpdated(res.data.last_updated || new Date().toLocaleTimeString());
+          setIsLive(!!res.data.is_live);
+          setDataSource(res.data.data_source_gu || res.data.data_source || '');
         }
       })
       .catch((err) => {
@@ -140,9 +145,22 @@ const MarketPricesWidget = ({ districtId }) => {
               <h2 className="text-[19px] font-extrabold text-[#0B3B24] tracking-tight">
                 ગુજરાત APMC બજાર ભાવ (Mandi Rates)
               </h2>
+              {isLive ? (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-100 border border-emerald-300 text-emerald-700 text-[10px] font-extrabold uppercase tracking-wide">
+                  <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse inline-block"></span>
+                  LIVE
+                </span>
+              ) : (
+                <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-amber-50 border border-amber-200 text-amber-700 text-[10px] font-bold uppercase tracking-wide">
+                  APMC બેન્ચમાર્ક
+                </span>
+              )}
             </div>
             <p className="text-[12px] text-gray-500 mt-0.5">
-              ગોંડલ, રાજકોટ, ઊંઝા, મહુવા સહિત ગુજરાતના મુખ્ય માર્કેટ યાર્ડના દૈનિક લાઈવ હરાજી ભાવ
+              {isLive
+                ? (dataSource || 'Live AGMARKNET - data.gov.in (Ministry of Agriculture)')
+                : 'ગોંડલ, રાજકોટ, ઊંઝા, મહુવા સહિત ગુજરાતના મુખ્ય માર્કેટ યાર્ડના દૈનિક લાઈવ હરાજી ભાવ'
+              }
             </p>
           </div>
 
@@ -192,10 +210,10 @@ const MarketPricesWidget = ({ districtId }) => {
             {/* Refresh Button */}
             <button
               type="button"
-              onClick={fetchPrices}
+              onClick={() => fetchPrices(true)}
               disabled={isLoading}
               className="p-1.5 text-gray-400 hover:text-[#0B5D34] hover:bg-gray-100 rounded-lg transition-colors cursor-pointer"
-              title="રીફ્રેશ કરો"
+              title="રીફ્રેશ કરો (Live ડેટા)"
             >
               <RefreshCw className={`w-4 h-4 ${isLoading ? 'animate-spin text-[#0B5D34]' : ''}`} />
             </button>

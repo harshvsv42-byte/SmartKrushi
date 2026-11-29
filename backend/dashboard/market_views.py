@@ -2,6 +2,7 @@ import datetime
 from rest_framework.views import APIView
 from rest_framework.response import Response
 from rest_framework.permissions import AllowAny
+from dashboard.agmarknet_fetcher import fetch_gujarat_prices, clear_cache
 
 GUJARAT_MANDIS = [
     {"id": "all", "name": "All Gujarat Mandis", "name_gu": "સમગ્ર ગુજરાત (બધા માર્કેટ યાર્ડ)"},
@@ -617,9 +618,15 @@ class MarketPricesView(APIView):
         district_filter = request.query_params.get('district', '').strip().lower()
         mandi_filter = request.query_params.get('mandi', '').strip().lower()
         category_filter = request.query_params.get('category', '').strip().lower()
+        force_refresh = request.query_params.get('refresh', 'false').lower() == 'true'
 
-        prices = get_base_prices()
+        # --- Fetch prices: LIVE from data.gov.in if API key set, else curated fallback ---
+        if force_refresh:
+            clear_cache()
 
+        prices, is_live = fetch_gujarat_prices()
+
+        # --- Apply filters ---
         if mandi_filter and mandi_filter != 'all':
             prices = [
                 p for p in prices
@@ -646,6 +653,14 @@ class MarketPricesView(APIView):
                 or district_filter in p["mandi"].lower()
             ]
 
+        # Build data source label shown in the UI
+        if is_live:
+            data_source = "LIVE - data.gov.in (AGMARKNET)"
+            data_source_gu = "LIVE - સરકારી APMC ડેટા (data.gov.in)"
+        else:
+            data_source = "Curated APMC benchmark data (set DATA_GOV_API_KEY in .env for live)"
+            data_source_gu = "APMC બેન્ચમાર્ક ડેટા (live માટે .env માં DATA_GOV_API_KEY ઉમેરો)"
+
         # If client requested json structure with mandis and categories metadata:
         include_meta = request.query_params.get('include_meta', 'false').lower() == 'true'
         if include_meta:
@@ -654,7 +669,10 @@ class MarketPricesView(APIView):
                 "mandis": GUJARAT_MANDIS,
                 "categories": GUJARAT_CATEGORIES,
                 "last_updated": datetime.datetime.now().strftime("%d-%m-%Y %I:%M %p"),
-                "total_items": len(prices)
+                "total_items": len(prices),
+                "is_live": is_live,
+                "data_source": data_source,
+                "data_source_gu": data_source_gu,
             })
 
         return Response(prices)
