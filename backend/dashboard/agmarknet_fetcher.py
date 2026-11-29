@@ -28,6 +28,16 @@ import os
 import datetime
 import logging
 import requests
+from pathlib import Path
+
+# Ensure .env is loaded even if this module is imported before Django fully starts
+_env_path = Path(__file__).resolve().parent.parent / '.env'
+if _env_path.exists():
+    try:
+        from dotenv import load_dotenv
+        load_dotenv(_env_path, override=False)  # override=False: don't overwrite already-set env vars
+    except ImportError:
+        pass
 
 logger = logging.getLogger(__name__)
 
