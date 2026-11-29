@@ -1,7 +1,11 @@
 import { useRef, useState } from 'react';
-import { Search, Zap, Upload, Camera, AlertTriangle, Loader2 } from 'lucide-react';
+import { Search, Zap, Upload, Camera, AlertTriangle, Loader2, Sparkles } from 'lucide-react';
+import { useTranslation } from 'react-i18next';
 
 const ImageAnalysisView = ({ activeReport, onUpload, uploading }) => {
+  const { i18n } = useTranslation();
+  const isGujarati = (i18n.language || 'gu') === 'gu';
+
   const fileInputRef = useRef(null);
   const cameraInputRef = useRef(null);
   const [previewUrl, setPreviewUrl] = useState(null);
@@ -16,11 +20,21 @@ const ImageAnalysisView = ({ activeReport, onUpload, uploading }) => {
     }
   };
 
-  const currentImage = previewUrl || activeReport?.image_url || '/images/late_blight.png';
-  const diseaseName = activeReport?.disease_name || 'LATE BLIGHT';
+  // If backend returns a media URL (e.g. /media/diagnostics/...) attach server origin if needed
+  let serverImage = activeReport?.image_url;
+  if (serverImage && serverImage.startsWith('/media/')) {
+    serverImage = `http://127.0.0.1:8000${serverImage}`;
+  }
+
+  const currentImage = previewUrl || serverImage || '/images/late_blight.png';
+  const diseaseName = (isGujarati && activeReport?.disease_name_gu)
+    ? activeReport.disease_name_gu
+    : (activeReport?.disease_name || 'LATE BLIGHT');
+
+  const isGemini = activeReport?.is_gemini_detected;
 
   return (
-    <div className="relative w-full h-[320px] rounded-xl overflow-hidden shadow-[0_4px_6px_rgba(0,0,0,0.05)] border border-[#E5E7EB] bg-black">
+    <div className="relative w-full h-[320px] rounded-2xl overflow-hidden shadow-[0_4px_6px_rgba(0,0,0,0.05)] border border-[#E5E7EB] bg-black">
       {/* Hidden file inputs */}
       <input
         type="file"
@@ -49,71 +63,79 @@ const ImageAnalysisView = ({ activeReport, onUpload, uploading }) => {
       />
 
       {/* Gradient Overlay for better text readability at the bottom */}
-      <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/80 to-transparent"></div>
+      <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-black/85 via-black/40 to-transparent"></div>
+
+      {/* Top badges */}
+      <div className="absolute top-4 right-4 z-20 flex items-center gap-2">
+        {isGemini ? (
+          <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-600/90 backdrop-blur-md text-white text-[11px] font-extrabold uppercase shadow-sm">
+            <Sparkles className="w-3.5 h-3.5" />
+            Gemini Vision 2.5
+          </span>
+        ) : (
+          <span className="inline-flex items-center gap-1 px-3 py-1 rounded-full bg-black/50 backdrop-blur-md text-white/90 text-[11px] font-bold uppercase">
+            AI Scanner
+          </span>
+        )}
+      </div>
 
       {/* Uploading Overlay */}
       {uploading && (
-        <div className="absolute inset-0 bg-black/60 backdrop-blur-sm flex flex-col items-center justify-center gap-3 z-30">
-          <Loader2 className="w-8 h-8 text-white animate-spin" />
-          <span className="text-white text-[14px] font-medium tracking-wide">
-            Analyzing foliage with Vision AI...
+        <div className="absolute inset-0 bg-black/75 backdrop-blur-sm flex flex-col items-center justify-center gap-3 z-30">
+          <Loader2 className="w-9 h-9 text-emerald-400 animate-spin" />
+          <span className="text-white text-[15px] font-bold tracking-wide">
+            {isGujarati ? 'Gemini AI વડે પાનના રોગનું વિશ્લેષણ ચાલુ છે...' : 'Analyzing foliage with Gemini Vision AI...'}
+          </span>
+          <span className="text-emerald-200 text-[12px]">
+            {isGujarati ? 'રોગના લક્ષણો અને ઉપાયો તૈયાર થઈ રહ્યા છે' : 'Detecting pathogen, symptoms, and organic treatments'}
           </span>
         </div>
       )}
 
       {/* Bounding Box overlay */}
       {!uploading && (
-        <div className="absolute top-[25%] left-[25%] w-[50%] h-[45%] border-[2px] border-[#D7392E] rounded-md pointer-events-none shadow-[0_0_15px_rgba(215,57,46,0.5)]">
+        <div className="absolute top-[22%] left-[25%] w-[50%] h-[48%] border-[2px] border-emerald-400 rounded-lg pointer-events-none shadow-[0_0_20px_rgba(52,211,153,0.4)]">
           {/* Label tag */}
-          <div className="absolute top-0 left-0 -mt-[1px] -ml-[1px] bg-[#D7392E] text-white text-[11px] font-bold px-[8px] py-[4px] rounded-br-md rounded-tl-sm flex items-center gap-[4px] tracking-wider uppercase">
+          <div className="absolute top-0 left-0 -mt-[1px] -ml-[1px] bg-emerald-600 text-white text-[11px] font-bold px-[10px] py-[4px] rounded-br-lg rounded-tl-sm flex items-center gap-[5px] tracking-wide shadow-xs">
             <AlertTriangle className="w-[12px] h-[12px] stroke-[2.5]" />
-            {diseaseName}
+            <span>{diseaseName}</span>
           </div>
         </div>
       )}
 
-      {/* Bottom Left controls */}
-      <div className="absolute bottom-[24px] left-[24px] flex flex-col gap-[12px] z-20">
-        <span className="text-white text-[10px] font-bold tracking-wider uppercase opacity-90">
-          REAL-TIME ANALYSIS
+      {/* Bottom Left status */}
+      <div className="absolute bottom-[20px] left-[20px] flex flex-col gap-1 z-20">
+        <span className="text-emerald-300 text-[11px] font-black tracking-wider uppercase flex items-center gap-1.5">
+          <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+          {isGujarati ? 'AI ફોટો સ્કેનર' : 'REAL-TIME SCAN'}
         </span>
-        <div className="flex gap-[12px]">
-          <button
-            type="button"
-            title="Inspect"
-            className="w-[42px] h-[42px] rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center hover:bg-white/30 transition-colors border border-white/30"
-          >
-            <Search className="w-[20px] h-[20px] text-white stroke-[2]" />
-          </button>
-          <button
-            type="button"
-            title="AI Scan"
-            className="w-[42px] h-[42px] rounded-full bg-white/20 backdrop-blur-md flex items-center justify-center hover:bg-white/30 transition-colors border border-white/30"
-          >
-            <Zap className="w-[20px] h-[20px] text-white stroke-[2]" />
-          </button>
-        </div>
+        <span className="text-white/90 text-[13px] font-bold">
+          {activeReport?.crop_name_gu || activeReport?.crop_name || 'પાક વિશ્લેષણ'}
+        </span>
       </div>
 
-      {/* Bottom Right controls */}
-      <div className="absolute bottom-[24px] right-[24px] flex gap-[12px] z-20">
+      {/* Bottom Right upload controls */}
+      <div className="absolute bottom-[16px] right-[16px] flex items-center gap-2 z-20">
         <button
           type="button"
           onClick={() => fileInputRef.current?.click()}
           disabled={uploading}
-          className="flex items-center gap-[8px] bg-white/20 backdrop-blur-md text-white text-[13px] font-semibold px-[20px] py-[12px] rounded-lg hover:bg-white/30 transition-colors border border-white/30 cursor-pointer"
+          className="flex items-center gap-2 bg-white/20 hover:bg-white/30 backdrop-blur-md text-white text-[12px] font-bold px-3.5 py-2 rounded-xl transition-all border border-white/30 cursor-pointer active:scale-95"
+          title="ગેલેરીમાંથી ફોટો પસંદ કરો"
         >
-          <Upload className="w-[16px] h-[16px] stroke-[2]" />
-          Upload Image
+          <Upload className="w-4 h-4" />
+          <span>{isGujarati ? 'ફોટો અપલોડ' : 'Upload'}</span>
         </button>
+
         <button
           type="button"
           onClick={() => cameraInputRef.current?.click()}
           disabled={uploading}
-          className="flex items-center gap-[8px] bg-[#06291C] text-white text-[13px] font-semibold px-[20px] py-[12px] rounded-lg hover:bg-[#093B28] transition-colors border border-[#06291C] cursor-pointer"
+          className="flex items-center gap-2 bg-[#0B5D34] hover:bg-[#084828] text-white text-[12px] font-bold px-4 py-2 rounded-xl transition-all border border-emerald-400/30 cursor-pointer active:scale-95 shadow-md"
+          title="લાઇવ કેમેરાથી ફોટો પાડો"
         >
-          <Camera className="w-[16px] h-[16px] stroke-[2]" />
-          Use Live Camera
+          <Camera className="w-4 h-4" />
+          <span>{isGujarati ? 'કેમેરા' : 'Camera'}</span>
         </button>
       </div>
     </div>

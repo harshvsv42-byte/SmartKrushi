@@ -1,4 +1,4 @@
-import { useState, useEffect, useMemo } from 'react';
+import { useState, useEffect, useMemo, useRef } from 'react';
 import {
   TrendingUp,
   TrendingDown,
@@ -12,7 +12,9 @@ import {
   RefreshCw,
   Sparkles,
   Layers,
-  Scale
+  Scale,
+  ChevronLeft,
+  ChevronRight
 } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { marketApi } from '../../api/services';
@@ -38,6 +40,16 @@ const MarketPricesWidget = ({ districtId }) => {
   const [lastUpdated, setLastUpdated] = useState('');
   const [isLive, setIsLive] = useState(false);
   const [dataSource, setDataSource] = useState('');
+  const categoryScrollRef = useRef(null);
+
+  const scrollCategories = (dir) => {
+    if (categoryScrollRef.current) {
+      categoryScrollRef.current.scrollBy({
+        left: dir === 'left' ? -240 : 240,
+        behavior: 'smooth',
+      });
+    }
+  };
 
   // Mandi Calculator State
   const [calcOpen, setCalcOpen] = useState(false);
@@ -256,7 +268,7 @@ const MarketPricesWidget = ({ districtId }) => {
                 type="text"
                 value={searchQuery}
                 onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="દા.ત. કપાસ, જીરું, મગફળી, ઘઉં, Cumin, Cotton..."
+                placeholder="દા.ત. કેરી, કેળા, ટામેટા, કપાસ, જીરું, મગફળી, Mango, Tomato..."
                 className="w-full pl-9 pr-4 py-2 bg-gray-50 border border-gray-200 rounded-xl text-[13px] text-gray-800 placeholder-gray-400 outline-none focus:border-[#0B5D34] transition-colors"
               />
             </div>
@@ -264,29 +276,58 @@ const MarketPricesWidget = ({ districtId }) => {
 
         </div>
 
-        {/* Category Pills Row */}
-        <div className="flex items-center gap-1.5 overflow-x-auto no-scrollbar pt-3 mt-2 border-t border-gray-100">
-          {[
-            { id: 'all', label_gu: 'બધા પાક' },
-            { id: 'cash_crop', label_gu: 'રોકડિયા પાક (કપાસ)' },
-            { id: 'oilseeds', label_gu: 'તેલીબિયાં (મગફળી, એરંડા, રાયડો)' },
-            { id: 'spices', label_gu: 'મસાલા (જીરું, વરિયાળી, ઈસબગુલ)' },
-            { id: 'grains', label_gu: 'અનાજ & કઠોળ (ઘઉં, ચણા, બાજરી)' },
-            { id: 'vegetables', label_gu: 'શાકભાજી (ડુંગળી, લસણ, બટાટા)' },
-          ].map((cat) => (
-            <button
-              key={cat.id}
-              type="button"
-              onClick={() => setSelectedCategory(cat.id)}
-              className={`shrink-0 px-3 py-1 rounded-full text-[12px] font-bold transition-all cursor-pointer ${
-                selectedCategory === cat.id
-                  ? 'bg-[#0B5D34] text-white shadow-xs'
-                  : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
-              }`}
-            >
-              {cat.label_gu}
-            </button>
-          ))}
+        {/* Category Pills Row with Left/Right Web Slider Controls */}
+        <div className="relative flex items-center gap-1.5 pt-3 mt-2 border-t border-gray-100">
+          <button
+            type="button"
+            onClick={() => scrollCategories('left')}
+            aria-label="Scroll categories left"
+            className="hidden sm:flex shrink-0 items-center justify-center w-7 h-7 rounded-full bg-gray-100 hover:bg-emerald-100 text-gray-600 hover:text-[#0B5D34] border border-gray-200 transition-colors cursor-pointer"
+          >
+            <ChevronLeft className="w-4 h-4" />
+          </button>
+
+          <div
+            ref={categoryScrollRef}
+            onWheel={(e) => {
+              if (categoryScrollRef.current && Math.abs(e.deltaY) > 0) {
+                categoryScrollRef.current.scrollLeft += e.deltaY;
+              }
+            }}
+            className="flex items-center gap-1.5 overflow-x-auto no-scrollbar scroll-smooth flex-1 py-0.5"
+          >
+            {(categories.length > 0 ? categories : [
+              { id: 'all', label_gu: 'બધા પાક' },
+              { id: 'cash_crop', label_gu: 'રોકડિયા પાક (કપાસ, શેરડી)' },
+              { id: 'oilseeds', label_gu: 'તેલીબિયાં (મગફળી, એરંડા, રાયડો, તલ)' },
+              { id: 'spices', label_gu: 'મસાલા (જીરું, વરિયાળી, ધાણા, હળદર)' },
+              { id: 'grains', label_gu: 'અનાજ & કઠોળ (ઘઉં, ચણા, બાજરી, તુવેર)' },
+              { id: 'vegetables', label_gu: 'શાકભાજી (ડુંગળી, ટામેટા, બટાટા, ભીંડા)' },
+              { id: 'fruits', label_gu: 'ફળો (કેરી, દાડમ, કેળા, પપૈયા, ચીકુ)' },
+            ]).map((cat) => (
+              <button
+                key={cat.id}
+                type="button"
+                onClick={() => setSelectedCategory(cat.id)}
+                className={`shrink-0 px-3 py-1 rounded-full text-[12px] font-bold transition-all cursor-pointer whitespace-nowrap ${
+                  selectedCategory === cat.id
+                    ? 'bg-[#0B5D34] text-white shadow-xs'
+                    : 'bg-gray-100 text-gray-600 hover:bg-gray-200'
+                }`}
+              >
+                {cat.label_gu || cat.label}
+              </button>
+            ))}
+          </div>
+
+          <button
+            type="button"
+            onClick={() => scrollCategories('right')}
+            aria-label="Scroll categories right"
+            className="hidden sm:flex shrink-0 items-center justify-center w-7 h-7 rounded-full bg-gray-100 hover:bg-emerald-100 text-gray-600 hover:text-[#0B5D34] border border-gray-200 transition-colors cursor-pointer"
+          >
+            <ChevronRight className="w-4 h-4" />
+          </button>
         </div>
 
       </div>
