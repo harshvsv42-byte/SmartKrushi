@@ -87,9 +87,6 @@ const MainLayout = () => {
                 <span className="text-[20px] font-extrabold text-[#0B5D34] tracking-tight leading-tight">
                   SmartKrushi
                 </span>
-                <span className="text-[10px] font-bold uppercase tracking-wider bg-emerald-100 text-emerald-800 px-2 py-0.5 rounded-full">
-                  AI Krushi
-                </span>
               </div>
               <p className="text-[12px] font-semibold text-emerald-800/80 -mt-0.5">
                 સ્માર્ટ કૃષિ સહાયક
