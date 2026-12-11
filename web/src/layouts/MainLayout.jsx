@@ -7,6 +7,7 @@ import {
   CloudSun,
   Stethoscope,
   TrendingUp,
+  Landmark,
   Info,
   User,
   LogOut,
@@ -63,6 +64,7 @@ const MainLayout = () => {
     { to: '/weather', label: t('nav.weather', 'હવામાન (Weather)'), icon: CloudSun },
     { to: '/diagnostics', label: t('nav.diagnostics', 'રોગ નિદાન (Diagnostics)'), icon: Stethoscope },
     { to: '/market', label: t('nav.market', 'બજાર ભાવ (Market)'), icon: TrendingUp },
+    { to: '/schemes', label: t('nav.schemes', 'યોજના'), icon: Landmark },
     { to: '/about', label: t('nav.about', 'અમારા વિશે (About)'), icon: Info },
   ];
 

@@ -1,5 +1,4 @@
 import MarketPricesWidget from '../components/market/MarketPricesWidget';
-import GovernmentSchemesWidget from '../components/market/GovernmentSchemesWidget';
 import CropCalendarWidget from '../components/market/CropCalendarWidget';
 import { useTranslation } from 'react-i18next';
 import { useNavigate } from 'react-router-dom';
@@ -52,9 +51,6 @@ const MarketPage = () => {
 
           {/* Market Prices (full width, most important) */}
           <MarketPricesWidget />
-
-          {/* Government Schemes */}
-          <GovernmentSchemesWidget />
 
           {/* Crop Calendar */}
           <CropCalendarWidget />

@@ -3,6 +3,7 @@ import MainLayout from '../layouts/MainLayout';
 import HomePage from '../pages/HomePage';
 import DiagnosticsPage from '../pages/DiagnosticsPage';
 import MarketPage from '../pages/MarketPage';
+import SchemesPage from '../pages/SchemesPage';
 import ProfilePage from '../pages/ProfilePage';
 import LoginPage from '../pages/LoginPage';
 import RegisterPage from '../pages/RegisterPage';
@@ -30,6 +31,7 @@ const AppRoutes = () => {
         <Route path="soil" element={<SoilDetailsPage />} />
         <Route path="diagnostics" element={<DiagnosticsPage />} />
         <Route path="market" element={<MarketPage />} />
+        <Route path="schemes" element={<SchemesPage />} />
         <Route path="about" element={<AboutPage />} />
 
         {/* Authenticated user profile */}

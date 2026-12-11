@@ -42,6 +42,14 @@ const HomePage = () => {
       navigate('/soil');
     } else if (type === 'diagnostics' || type === 'protection') {
       navigate('/diagnostics');
+    } else if (type === 'weather') {
+      navigate('/weather');
+    } else if (type === 'market') {
+      navigate('/market');
+    } else if (type === 'schemes') {
+      navigate('/schemes');
+    } else if (type === 'about') {
+      navigate('/about');
     } else {
       setActiveDrawer(type);
     }
