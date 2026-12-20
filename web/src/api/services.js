@@ -42,6 +42,9 @@ export const locationApi = {
   locate: (latitude, longitude) => apiClient.get('/locations/districts/locate/', { params: { latitude, longitude } }),
   update: (latitude, longitude, locationName = '') => apiClient.post('/locations/districts/locate/', { latitude, longitude, location_name: locationName }),
   listDistricts: (state = '') => apiClient.get('/locations/districts/', { params: state ? { state } : {} }),
+  districts: (state = '') => apiClient.get('/locations/districts/', { params: state ? { state } : {} }),
+  talukas: (districtId = '') => apiClient.get('/locations/talukas/', { params: districtId ? { district: districtId } : {} }),
+  villages: (talukaId = '') => apiClient.get('/locations/villages/', { params: talukaId ? { taluka: talukaId } : {} }),
   listStates: () => apiClient.get('/locations/states/'),
 };
 
