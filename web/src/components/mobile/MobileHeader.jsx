@@ -1,4 +1,5 @@
 import { useState, useRef, useEffect } from 'react';
+import { createPortal } from 'react-dom';
 import { MapPin, Search, Mic, ChevronDown, Check, Globe } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
 import { Link, useNavigate } from 'react-router-dom';
@@ -213,9 +214,9 @@ const MobileHeader = ({
         </div>
       </div>
 
-      {/* District Selector Modal */}
-      {districtsModalOpen && (
-        <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
+      {/* District Selector Modal (portaled to body so it always sits above WeatherCard & navbar) */}
+      {districtsModalOpen && createPortal(
+        <div className="fixed inset-0 z-[999] flex items-center justify-center p-4 bg-black/60 backdrop-blur-xs">
           <div className="bg-white rounded-2xl p-5 max-w-sm w-full text-gray-900 shadow-2xl max-h-[80vh] flex flex-col">
             <div className="flex items-center justify-between pb-3 border-b border-gray-100">
               <h3 className="font-bold text-[16px] text-[#0B5D34]">જિલ્લો પસંદ કરો (Select District)</h3>
@@ -275,7 +276,8 @@ const MobileHeader = ({
               </button>
             </div>
           </div>
-        </div>
+        </div>,
+        document.body
       )}
 
     </header>

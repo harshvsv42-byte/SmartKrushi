@@ -75,10 +75,10 @@ const MainLayout = () => {
           1. DESKTOP NAVIGATION BAR (visible on md: and larger screens)
          ───────────────────────────────────────────────────────────── */}
       <header className="hidden md:block bg-white/95 backdrop-blur-md sticky top-0 z-50 border-b border-emerald-900/10 shadow-xs">
-        <div className="max-w-7xl mx-auto px-6 h-[72px] flex items-center justify-between">
+        <div className="max-w-7xl mx-auto px-4 lg:px-6 h-[72px] flex items-center justify-between gap-4">
           
           {/* Brand Logo & Title */}
-          <Link to="/" className="flex items-center gap-3 group">
+          <Link to="/" className="flex items-center gap-2.5 group shrink-0">
             <img
               src="/applogo.jpg"
               alt="SmartKrushi Logo"
