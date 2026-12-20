@@ -2,12 +2,13 @@
  * RegisterPage: Farmer registration using existing Django RegisterSerializer fields.
  * Matches the app's green-and-white design system.
  */
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { useNavigate, Link } from 'react-router-dom';
 import { UserPlus, Loader2, Eye, EyeOff } from 'lucide-react';
 import { useTranslation } from 'react-i18next';
-import { authApi } from '../api/services';
+import { authApi, locationApi } from '../api/services';
 import { useAuth } from '../context/AuthContext';
+import { translateLocation } from '../utils/translateData';
 
 const LANGUAGE_OPTIONS = [
   { value: 'en', label: 'English' },
@@ -16,9 +17,22 @@ const LANGUAGE_OPTIONS = [
 ];
 
 const RegisterPage = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
   const { login } = useAuth();
   const navigate = useNavigate();
+
+  const [districtsList, setDistrictsList] = useState([]);
+  const [talukasList, setTalukasList] = useState([]);
+  const [villagesList, setVillagesList] = useState([]);
+
+  useEffect(() => {
+    locationApi.districts('Gujarat')
+      .then((res) => {
+        const list = res.data?.results || res.data || [];
+        setDistrictsList(Array.isArray(list) ? list : []);
+      })
+      .catch(() => {});
+  }, []);
 
   const [form, setForm] = useState({
     full_name: '',
@@ -224,7 +238,33 @@ const RegisterPage = () => {
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold text-[#111827] mb-1 uppercase tracking-wide">{t('auth.district', 'District')}</label>
-                  <input type="text" name="district" value={form.district} onChange={handleChange} placeholder="e.g. Ahmedabad" className={inputClass('district')} />
+                  <select
+                    name="district"
+                    value={form.district}
+                    onChange={(e) => {
+                      const val = e.target.value;
+                      setForm((prev) => ({ ...prev, district: val, taluka: '', village: '' }));
+                      setTalukasList([]);
+                      setVillagesList([]);
+                      const found = districtsList.find((d) => (d.district_name || d.name) === val);
+                      if (found?.id) {
+                        locationApi.talukas(found.id)
+                          .then((res) => setTalukasList(res.data?.results || res.data || []))
+                          .catch(() => {});
+                      }
+                    }}
+                    className={inputClass('district')}
+                  >
+                    <option value="">{i18n.language === 'gu' ? 'જિલ્લો પસંદ કરો' : 'Select District'}</option>
+                    {districtsList.map((d) => {
+                      const name = d.district_name || d.name;
+                      return (
+                        <option key={d.id || name} value={name}>
+                          {translateLocation(name, i18n.language)}
+                        </option>
+                      );
+                    })}
+                  </select>
                 </div>
               </div>
 
@@ -232,11 +272,54 @@ const RegisterPage = () => {
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-[11px] font-bold text-[#111827] mb-1 uppercase tracking-wide">{t('auth.taluka', 'Taluka')}</label>
-                  <input type="text" name="taluka" value={form.taluka} onChange={handleChange} placeholder="e.g. Daskroi" className={inputClass('taluka')} />
+                  {talukasList.length > 0 ? (
+                    <select
+                      name="taluka"
+                      value={form.taluka}
+                      onChange={(e) => {
+                        const val = e.target.value;
+                        setForm((prev) => ({ ...prev, taluka: val, village: '' }));
+                        setVillagesList([]);
+                        const found = talukasList.find((tl) => (tl.taluka_name || tl.name) === val);
+                        if (found?.id) {
+                          locationApi.villages(found.id)
+                            .then((res) => setVillagesList(res.data?.results || res.data || []))
+                            .catch(() => {});
+                        }
+                      }}
+                      className={inputClass('taluka')}
+                    >
+                      <option value="">{i18n.language === 'gu' ? 'તાલુકો પસંદ કરો' : 'Select Taluka'}</option>
+                      {talukasList.map((tl) => {
+                        const name = tl.taluka_name || tl.name;
+                        return (
+                          <option key={tl.id || name} value={name}>
+                            {translateLocation(name, i18n.language)}
+                          </option>
+                        );
+                      })}
+                    </select>
+                  ) : (
+                    <input type="text" name="taluka" value={form.taluka} onChange={handleChange} placeholder="e.g. Daskroi" className={inputClass('taluka')} />
+                  )}
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold text-[#111827] mb-1 uppercase tracking-wide">{t('auth.village', 'Village')}</label>
-                  <input type="text" name="village" value={form.village} onChange={handleChange} placeholder="e.g. Bavla" className={inputClass('village')} />
+                  {villagesList.length > 0 ? (
+                    <select name="village" value={form.village} onChange={handleChange} className={inputClass('village')}>
+                      <option value="">{i18n.language === 'gu' ? 'ગામ / શહેર પસંદ કરો' : 'Select Village / City'}</option>
+                      {villagesList.map((v) => {
+                        const name = v.village_name || v.name;
+                        return (
+                          <option key={v.id || name} value={name}>
+                            {translateLocation(name, i18n.language)}
+                          </option>
+                        );
+                      })}
+                    </select>
+                  ) : (
+                    <input type="text" name="village" value={form.village} onChange={handleChange} placeholder="e.g. Bavla" className={inputClass('village')} />
+                  )}
                 </div>
               </div>
 
