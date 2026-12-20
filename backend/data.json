@@ -4819,14 +4819,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.852Z",
-    "updated_at": "2026-12-20T13:02:19.852Z"
+    "updated_at": "2026-12-20T18:39:48.857Z"
   }
 },
 {
@@ -4846,14 +4846,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.859Z",
-    "updated_at": "2026-12-20T13:02:19.859Z"
+    "updated_at": "2026-12-20T18:39:48.690Z"
   }
 },
 {
@@ -4873,14 +4873,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.864Z",
-    "updated_at": "2026-12-20T13:02:19.864Z"
+    "updated_at": "2026-12-20T18:39:48.918Z"
   }
 },
 {
@@ -4900,14 +4900,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.871Z",
-    "updated_at": "2026-12-20T13:02:19.871Z"
+    "updated_at": "2026-12-20T18:39:48.896Z"
   }
 },
 {
@@ -4927,14 +4927,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.880Z",
-    "updated_at": "2026-12-20T13:02:19.880Z"
+    "updated_at": "2026-12-20T18:39:48.974Z"
   }
 },
 {
@@ -4954,14 +4954,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.888Z",
-    "updated_at": "2026-12-20T13:02:19.888Z"
+    "updated_at": "2026-12-20T18:39:48.878Z"
   }
 },
 {
@@ -4981,14 +4981,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.896Z",
-    "updated_at": "2026-12-20T13:02:19.896Z"
+    "updated_at": "2026-12-20T18:39:48.926Z"
   }
 },
 {
@@ -5008,14 +5008,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.902Z",
-    "updated_at": "2026-12-20T13:02:19.902Z"
+    "updated_at": "2026-12-20T18:39:48.807Z"
   }
 },
 {
@@ -5035,14 +5035,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.909Z",
-    "updated_at": "2026-12-20T13:02:19.909Z"
+    "updated_at": "2026-12-20T18:39:48.872Z"
   }
 },
 {
@@ -5062,14 +5062,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.915Z",
-    "updated_at": "2026-12-20T13:02:19.915Z"
+    "updated_at": "2026-12-20T18:39:48.796Z"
   }
 },
 {
@@ -5089,14 +5089,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "ઓછા ખાતરની જરૂર: વાવણી વખતે ડીએપી (DAP - 25 કિલો/એકર) + સલ્ફર (Sulphur) અને બાયો-રાઇઝોબિયમ આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "શિંગ કોરી ખાનાર ઈયળ (Pod Borer), સુકારો (Wilt). બચાવ: ફેરોમોન ટ્રેપ અને લીંબોળીનો અર્ક (NSKE 5%) છાંટવો.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.921Z",
-    "updated_at": "2026-12-20T13:02:19.921Z"
+    "updated_at": "2026-12-20T18:39:48.744Z"
   }
 },
 {
@@ -5116,14 +5116,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + પોટાશ (MOP), અને 25 તથા 50 દિવસે યુરિયા (Urea) ના હપ્તા આપવા.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ગેરુ (Rust), દાણાનો અંગારિયો (Smut), ગાભમારાની ઈયળ (Stem Borer). બચાવ: બીજ માવજત અને પ્રોપિકોનાઝોલ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T13:02:19.927Z",
-    "updated_at": "2026-12-20T13:02:19.927Z"
+    "updated_at": "2026-12-20T18:39:48.686Z"
   }
 },
 {
@@ -5143,14 +5143,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.672Z",
-    "updated_at": "2026-12-20T18:21:35.672Z"
+    "updated_at": "2026-12-20T18:39:48.978Z"
   }
 },
 {
@@ -5170,14 +5170,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.680Z",
-    "updated_at": "2026-12-20T18:21:35.680Z"
+    "updated_at": "2026-12-20T18:39:48.770Z"
   }
 },
 {
@@ -5197,14 +5197,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.686Z",
-    "updated_at": "2026-12-20T18:21:35.686Z"
+    "updated_at": "2026-12-20T18:39:48.749Z"
   }
 },
 {
@@ -5224,14 +5224,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.691Z",
-    "updated_at": "2026-12-20T18:21:35.691Z"
+    "updated_at": "2026-12-20T18:39:48.802Z"
   }
 },
 {
@@ -5251,14 +5251,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે ડીએપી (DAP) + સિંગલ સુપર ફોસ્ફેટ (SSP) + સલ્ફર (તેલ વધારવા માટે), અને 30 દિવસે યુરિયા (Urea) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ટીક્કા ટપકાં રોગ (Tikka Leaf Spot), મૂળનો સડો (Root Rot), લીલી ઈયળ. બચાવ: ટ્રાઇકોડર્મા અને મેન્કોઝેબ વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.697Z",
-    "updated_at": "2026-12-20T18:21:35.697Z"
+    "updated_at": "2026-12-20T18:39:48.865Z"
   }
 },
 {
@@ -5278,14 +5278,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.703Z",
-    "updated_at": "2026-12-20T18:21:35.703Z"
+    "updated_at": "2026-12-20T18:39:48.811Z"
   }
 },
 {
@@ -5305,14 +5305,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "છાણિયું ખાતર + હળવું ડીએપી (DAP) અને યુરિયા (Urea) બે હપ્તામાં આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "તળછારો (Downy Mildew) અને મોલોમશી (Aphids). બચાવ: મેટાલેક્સિલ + મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.710Z",
-    "updated_at": "2026-12-20T18:21:35.710Z"
+    "updated_at": "2026-12-20T18:39:48.834Z"
   }
 },
 {
@@ -5332,14 +5332,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.716Z",
-    "updated_at": "2026-12-20T18:21:35.716Z"
+    "updated_at": "2026-12-20T18:39:48.934Z"
   }
 },
 {
@@ -5359,14 +5359,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.722Z",
-    "updated_at": "2026-12-20T18:21:35.722Z"
+    "updated_at": "2026-12-20T18:39:48.828Z"
   }
 },
 {
@@ -5386,14 +5386,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.727Z",
-    "updated_at": "2026-12-20T18:21:35.727Z"
+    "updated_at": "2026-12-20T18:39:48.982Z"
   }
 },
 {
@@ -5413,14 +5413,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.732Z",
-    "updated_at": "2026-12-20T18:21:35.732Z"
+    "updated_at": "2026-12-20T18:39:48.845Z"
   }
 },
 {
@@ -5440,14 +5440,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.738Z",
-    "updated_at": "2026-12-20T18:21:35.738Z"
+    "updated_at": "2026-12-20T18:39:48.715Z"
   }
 },
 {
@@ -5467,14 +5467,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.744Z",
-    "updated_at": "2026-12-20T18:21:35.744Z"
+    "updated_at": "2026-12-20T18:39:48.720Z"
   }
 },
 {
@@ -5494,14 +5494,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "ઓછા ખાતરની જરૂર: વાવણી વખતે ડીએપી (DAP - 25 કિલો/એકર) + સલ્ફર (Sulphur) અને બાયો-રાઇઝોબિયમ આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "શિંગ કોરી ખાનાર ઈયળ (Pod Borer), સુકારો (Wilt). બચાવ: ફેરોમોન ટ્રેપ અને લીંબોળીનો અર્ક (NSKE 5%) છાંટવો.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.751Z",
-    "updated_at": "2026-12-20T18:21:35.751Z"
+    "updated_at": "2026-12-20T18:39:48.902Z"
   }
 },
 {
@@ -5521,14 +5521,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "ઓછા ખાતરની જરૂર: વાવણી વખતે ડીએપી (DAP - 25 કિલો/એકર) + સલ્ફર (Sulphur) અને બાયો-રાઇઝોબિયમ આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "શિંગ કોરી ખાનાર ઈયળ (Pod Borer), સુકારો (Wilt). બચાવ: ફેરોમોન ટ્રેપ અને લીંબોળીનો અર્ક (NSKE 5%) છાંટવો.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.758Z",
-    "updated_at": "2026-12-20T18:21:35.758Z"
+    "updated_at": "2026-12-20T18:39:48.820Z"
   }
 },
 {
@@ -5548,14 +5548,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે ડીએપી (DAP) + સિંગલ સુપર ફોસ્ફેટ (SSP) + સલ્ફર (તેલ વધારવા માટે), અને 30 દિવસે યુરિયા (Urea) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ટીક્કા ટપકાં રોગ (Tikka Leaf Spot), મૂળનો સડો (Root Rot), લીલી ઈયળ. બચાવ: ટ્રાઇકોડર્મા અને મેન્કોઝેબ વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:21:35.763Z",
-    "updated_at": "2026-12-20T18:21:35.763Z"
+    "updated_at": "2026-12-20T18:39:48.943Z"
   }
 },
 {
@@ -5575,14 +5575,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.157Z",
-    "updated_at": "2026-12-20T18:29:08.157Z"
+    "updated_at": "2026-12-20T18:39:48.704Z"
   }
 },
 {
@@ -5602,14 +5602,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.169Z",
-    "updated_at": "2026-12-20T18:29:08.169Z"
+    "updated_at": "2026-12-20T18:39:48.730Z"
   }
 },
 {
@@ -5629,14 +5629,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.180Z",
-    "updated_at": "2026-12-20T18:29:08.180Z"
+    "updated_at": "2026-12-20T18:39:48.755Z"
   }
 },
 {
@@ -5656,14 +5656,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + સલ્ફર (Sulphur), અને 30-45 દિવસે યુરિયા (Urea) તથા પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "કાળિયો / ચરમી (Blight), ભૂકી છારો (Powdery Mildew), મોલોમશી (Aphids). બચાવ: સલ્ફર 80% WP અથવા મેન્કોઝેબ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.189Z",
-    "updated_at": "2026-12-20T18:29:08.189Z"
+    "updated_at": "2026-12-20T18:39:48.676Z"
   }
 },
 {
@@ -5683,14 +5683,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.196Z",
-    "updated_at": "2026-12-20T18:29:08.196Z"
+    "updated_at": "2026-12-20T18:39:48.682Z"
   }
 },
 {
@@ -5710,14 +5710,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.204Z",
-    "updated_at": "2026-12-20T18:29:08.204Z"
+    "updated_at": "2026-12-20T18:39:48.815Z"
   }
 },
 {
@@ -5737,14 +5737,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.212Z",
-    "updated_at": "2026-12-20T18:29:08.212Z"
+    "updated_at": "2026-12-20T18:39:48.889Z"
   }
 },
 {
@@ -5764,14 +5764,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.219Z",
-    "updated_at": "2026-12-20T18:29:08.219Z"
+    "updated_at": "2026-12-20T18:39:48.968Z"
   }
 },
 {
@@ -5791,14 +5791,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.227Z",
-    "updated_at": "2026-12-20T18:29:08.227Z"
+    "updated_at": "2026-12-20T18:39:48.781Z"
   }
 },
 {
@@ -5818,14 +5818,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.234Z",
-    "updated_at": "2026-12-20T18:29:08.234Z"
+    "updated_at": "2026-12-20T18:39:48.909Z"
   }
 },
 {
@@ -5845,14 +5845,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.242Z",
-    "updated_at": "2026-12-20T18:29:08.242Z"
+    "updated_at": "2026-12-20T18:39:48.765Z"
   }
 },
 {
@@ -5872,14 +5872,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.249Z",
-    "updated_at": "2026-12-20T18:29:08.249Z"
+    "updated_at": "2026-12-20T18:39:48.791Z"
   }
 },
 {
@@ -5899,14 +5899,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વર્મીકમ્પોસ્ટ / છાણિયું ખાતર (10-15 કિલો/છોડ), ડીએપી (DAP), પોટાશ (MOP) અને યુરિયા (Urea) ફળ બેસતા સમયે આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ફળ માખી (Fruit Fly), ભૂકી છારો (Powdery Mildew), પાનના ટપકાં (Leaf Spot). બચાવ: લીંબોળીનું તેલ (Neem Oil) અને મેન્કોઝેબ (Mancozeb) છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.255Z",
-    "updated_at": "2026-12-20T18:29:08.255Z"
+    "updated_at": "2026-12-20T18:39:48.786Z"
   }
 },
 {
@@ -5926,14 +5926,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.263Z",
-    "updated_at": "2026-12-20T18:29:08.263Z"
+    "updated_at": "2026-12-20T18:39:48.739Z"
   }
 },
 {
@@ -5953,14 +5953,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.273Z",
-    "updated_at": "2026-12-20T18:29:08.273Z"
+    "updated_at": "2026-12-20T18:39:48.760Z"
   }
 },
 {
@@ -5980,14 +5980,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.278Z",
-    "updated_at": "2026-12-20T18:29:08.278Z"
+    "updated_at": "2026-12-20T18:39:48.709Z"
   }
 },
 {
@@ -6007,14 +6007,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.287Z",
-    "updated_at": "2026-12-20T18:29:08.287Z"
+    "updated_at": "2026-12-20T18:39:48.695Z"
   }
 },
 {
@@ -6034,14 +6034,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.293Z",
-    "updated_at": "2026-12-20T18:29:08.293Z"
+    "updated_at": "2026-12-20T18:39:48.776Z"
   }
 },
 {
@@ -6061,14 +6061,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.299Z",
-    "updated_at": "2026-12-20T18:29:08.299Z"
+    "updated_at": "2026-12-20T18:39:48.734Z"
   }
 },
 {
@@ -6088,14 +6088,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.306Z",
-    "updated_at": "2026-12-20T18:29:08.306Z"
+    "updated_at": "2026-12-20T18:39:48.960Z"
   }
 },
 {
@@ -6115,14 +6115,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.312Z",
-    "updated_at": "2026-12-20T18:29:08.312Z"
+    "updated_at": "2026-12-20T18:39:48.824Z"
   }
 },
 {
@@ -6142,14 +6142,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે છાણિયું ખાતર + ડીએપી (DAP), વૃદ્ધિ સમયે યુરિયા (Urea) અને ફૂલ/ફળ સમયે NPK 19:19:19 + પોટાશ (MOP) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "સુકારો (Wilt), પાન કોકડવા (Leaf Curl), સફેદ માખી અને મોલોમશી (Whitefly/Aphids). બચાવ: લીંબોળીનું તેલ અને ટ્રાઇકોડર્મા વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.320Z",
-    "updated_at": "2026-12-20T18:29:08.320Z"
+    "updated_at": "2026-12-20T18:39:48.725Z"
   }
 },
 {
@@ -6169,14 +6169,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "ઓછા ખાતરની જરૂર: વાવણી વખતે ડીએપી (DAP - 25 કિલો/એકર) + સલ્ફર (Sulphur) અને બાયો-રાઇઝોબિયમ આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "શિંગ કોરી ખાનાર ઈયળ (Pod Borer), સુકારો (Wilt). બચાવ: ફેરોમોન ટ્રેપ અને લીંબોળીનો અર્ક (NSKE 5%) છાંટવો.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.330Z",
-    "updated_at": "2026-12-20T18:29:08.330Z"
+    "updated_at": "2026-12-20T18:39:48.700Z"
   }
 },
 {
@@ -6196,14 +6196,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી સમયે ડીએપી (DAP) + સિંગલ સુપર ફોસ્ફેટ (SSP) + સલ્ફર (તેલ વધારવા માટે), અને 30 દિવસે યુરિયા (Urea) આપવું.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ટીક્કા ટપકાં રોગ (Tikka Leaf Spot), મૂળનો સડો (Root Rot), લીલી ઈયળ. બચાવ: ટ્રાઇકોડર્મા અને મેન્કોઝેબ વાપરવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.336Z",
-    "updated_at": "2026-12-20T18:29:08.336Z"
+    "updated_at": "2026-12-20T18:39:48.952Z"
   }
 },
 {
@@ -6223,14 +6223,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + પોટાશ (MOP), અને 25 તથા 50 દિવસે યુરિયા (Urea) ના હપ્તા આપવા.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ગેરુ (Rust), દાણાનો અંગારિયો (Smut), ગાભમારાની ઈયળ (Stem Borer). બચાવ: બીજ માવજત અને પ્રોપિકોનાઝોલ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.342Z",
-    "updated_at": "2026-12-20T18:29:08.342Z"
+    "updated_at": "2026-12-20T18:39:48.852Z"
   }
 },
 {
@@ -6250,14 +6250,14 @@
     "temperature_max": 35.0,
     "water_requirement": "Medium",
     "rainfall_requirement": null,
-    "fertilizer_requirement": null,
+    "fertilizer_requirement": "વાવણી વખતે ડીએપી (DAP) + પોટાશ (MOP), અને 25 તથા 50 દિવસે યુરિયા (Urea) ના હપ્તા આપવા.",
     "sowing_period": null,
     "harvesting_period": null,
     "irrigation_method": null,
-    "common_diseases": null,
+    "common_diseases": "ગેરુ (Rust), દાણાનો અંગારિયો (Smut), ગાભમારાની ઈયળ (Stem Borer). બચાવ: બીજ માવજત અને પ્રોપિકોનાઝોલ છાંટવું.",
     "image": "",
     "created_at": "2026-12-20T18:29:08.351Z",
-    "updated_at": "2026-12-20T18:29:08.351Z"
+    "updated_at": "2026-12-20T18:39:48.839Z"
   }
 },
 {
