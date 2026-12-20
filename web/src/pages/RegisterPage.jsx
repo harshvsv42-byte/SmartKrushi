@@ -305,21 +305,7 @@ const RegisterPage = () => {
                 </div>
                 <div>
                   <label className="block text-[11px] font-bold text-[#111827] mb-1 uppercase tracking-wide">{t('auth.village', 'Village')}</label>
-                  {villagesList.length > 0 ? (
-                    <select name="village" value={form.village} onChange={handleChange} className={inputClass('village')}>
-                      <option value="">{i18n.language === 'gu' ? 'ગામ / શહેર પસંદ કરો' : 'Select Village / City'}</option>
-                      {villagesList.map((v) => {
-                        const name = v.village_name || v.name;
-                        return (
-                          <option key={v.id || name} value={name}>
-                            {translateLocation(name, i18n.language)}
-                          </option>
-                        );
-                      })}
-                    </select>
-                  ) : (
-                    <input type="text" name="village" value={form.village} onChange={handleChange} placeholder="e.g. Bavla" className={inputClass('village')} />
-                  )}
+                  <input type="text" name="village" value={form.village} onChange={handleChange} placeholder={i18n.language === 'gu' ? 'દા.ત. બાવળા / હસપુરા' : 'e.g. Bavla'} className={inputClass('village')} />
                 </div>
               </div>
 
