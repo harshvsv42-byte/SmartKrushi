@@ -398,26 +398,39 @@ def fetch_gujarat_prices() -> tuple[list, bool]:
         logger.info("[Agmarknet] Returning cached prices.")
         return data, bool(data and data[0].get("is_live"))
 
-    # Try live API
+    # Try live API and merge with curated benchmark items so all 44+ crops/fruits/vegetables stay available
+    from dashboard.market_views import get_base_prices
+    benchmark = get_base_prices()
+
     raw_records = _fetch_from_data_gov()
     if raw_records:
-        prices = []
+        live_prices = []
+        seen_keys = set()
         for idx, rec in enumerate(raw_records, start=1):
             normalized = _normalize_record(rec, idx)
             if normalized:
-                prices.append(normalized)
+                live_prices.append(normalized)
+                seen_keys.add((normalized["crop_name"].split("(")[0].strip().lower(), normalized["mandi"].lower()))
 
-        if prices:
-            _PRICE_CACHE[cache_key] = (prices, datetime.datetime.now())
-            logger.info(f"[Agmarknet] Cached {len(prices)} live prices.")
-            return prices, True
+        if live_prices:
+            merged = list(live_prices)
+            next_id = len(merged) + 1
+            for item in benchmark:
+                key = (item["crop_name"].split("(")[0].strip().lower(), item["mandi"].lower())
+                if key not in seen_keys:
+                    item_copy = dict(item)
+                    item_copy["id"] = next_id
+                    merged.append(item_copy)
+                    next_id += 1
+
+            _PRICE_CACHE[cache_key] = (merged, datetime.datetime.now())
+            logger.info(f"[Agmarknet] Cached {len(live_prices)} live + {len(merged) - len(live_prices)} benchmark prices.")
+            return merged, True
 
     # Fallback to curated data (always works, no internet needed)
     logger.info("[Agmarknet] Using curated benchmark data as fallback.")
-    from dashboard.market_views import get_base_prices
-    fallback = get_base_prices()
-    _PRICE_CACHE[cache_key] = (fallback, datetime.datetime.now())
-    return fallback, False
+    _PRICE_CACHE[cache_key] = (benchmark, datetime.datetime.now())
+    return benchmark, False
 
 
 def clear_cache():
