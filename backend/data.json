@@ -1,0 +1,7002 @@
+[
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$gzboOGI9FwQB2ENtEzk5KV$Pa00h/xLWlWY3h2xSUI9Q9poiyDUsMS9GldZAORe9Vg=",
+    "last_login": "2026-09-30T17:56:34.288Z",
+    "is_superuser": true,
+    "username": "jilu",
+    "first_name": "",
+    "last_name": "",
+    "email": "pateljil7375@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-09-30T17:50:31.439Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$0xFQ6Sn3Es7l9g0QKGrnOu$cuYTp/YTY9st0LPA5b9sW9XRbSHmI7cF/PoRDRa6RVQ=",
+    "last_login": "2026-11-25T00:54:03.324Z",
+    "is_superuser": true,
+    "username": "jilu12",
+    "first_name": "",
+    "last_name": "",
+    "email": "pateljil7375@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-10-03T17:48:30.813Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$GOuA7bok9mHMzQSnGmPyUl$36gJhoh6WQePWppTI7zI/679mzPBDaBRk7+zH7OX8Qg=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "harsh123",
+    "first_name": "",
+    "last_name": "",
+    "email": "harshvsv3@gmail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-11-21T05:34:48.063Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "2p7msgdkx4ffo3b4fx7kfqfgy2wb71bg",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSE8Bigu3fsNZIBBqgaS0q6M_65NutDtPefcFwu4rTVsg5YwZ3Zmip1-t4jpQW0H-Y7t1nnqbV3myHeFH3Twa8_0vBzu30HFUb-1dbEAWQRZkotQnHJGKZRS20JTAgBvpHAaSlEkvSaB0kSjo9B-wmTY-wPU4Dc9:1xFQBF:DRg2cvbfpyKQTihAdHH5vGyBygu8vPFkrHxzKwWTeGM",
+    "expire_date": "2026-10-24T06:03:37.470Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "6cnhhu0iuyeasdvmoeev8geqqtq32t12",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQAP9lz4bwWKDt0bvfQBa6SNVAUtqT8d9Nkx70OjOZNwTatxL2zmtYZphAw-WXRUpProeYH1TvTaRWt3WJ4kjEabu4tZlf17P9GxTqBSZwPmZkR6hy8hGz195qTUoZl3lIiDhaJb3BnDWr0bAkZaM1UZpxoGTh8wXU4Dc9:1xDlS1:e9MNcHSeVwpyoodeeia3ZmjWPtzra4PLxiWzfcgAYiA",
+    "expire_date": "2026-10-19T16:22:05.464Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "b9dsas0wis2t7nonnnlrs58rbbyivdmh",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSE8Bigu3fsNZIBBqgaS0q6M_65NutDtPefcFwu4rTVsg5YwZ3Zmip1-t4jpQW0H-Y7t1nnqbV3myHeFH3Twa8_0vBzu30HFUb-1dbEAWQRZkotQnHJGKZRS20JTAgBvpHAaSlEkvSaB0kSjo9B-wmTY-wPU4Dc9:1xDLKx:gfMEgCcYLwhZIquym33IZ2B9x3EhvZGM8mgCqEeI_Ww",
+    "expire_date": "2026-10-18T12:29:03.300Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "hiv5jwpng7cx6un33u3e3pwmnsmztw0r",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSE8Bigu3fsNZIBBqgaS0q6M_65NutDtPefcFwu4rTVsg5YwZ3Zmip1-t4jpQW0H-Y7t1nnqbV3myHeFH3Twa8_0vBzu30HFUb-1dbEAWQRZkotQnHJGKZRS20JTAgBvpHAaSlEkvSaB0kSjo9B-wmTY-wPU4Dc9:1xDbup:R3uR6EV2D266sJIXj7dL_uboJ-YJ20YiHGv22DbmV9U",
+    "expire_date": "2026-10-19T06:11:11.745Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ihr1e4fgkol6vqj3pc58spxb3sppv0ab",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYoSxwmEsTtvQHacFtoKJAJT1b9XSAztene6Nwy8b-Ow17IOk0IHCJdfJpyfZT6EPni-LyYv87ZOYo7EnLaaftHyup7t32DkOkIHtkkhEqpolhsRUaEmBraZvfWuTYrRlySIRDbbmHxoESOTinOBCsHnC8HqNqI:1xJa6h:0U8wtmyWDuSzRvUkfHHJ1KwoWHJl1XhYSe7UyYP2uts",
+    "expire_date": "2026-11-04T17:28:07.268Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "npo2rplj9dnv37lx0jkz3z6kxi9fkak4",
+  "fields": {
+    "session_data": ".eJxVjDEOgzAMAP_iuYoSxwmEsTtvQHacFtoKJAJT1b9XSAztene6Nwy8b-Ow17IOk0IHCJdfJpyfZT6EPni-LyYv87ZOYo7EnLaaftHyup7t32DkOkIHtkkhEqpolhsRUaEmBraZvfWuTYrRlySIRDbbmHxoESOTinOBCsHnC8HqNqI:1xW1Gt:KoFP1nggO4WI-q6njlilqyCMVhTb7UeJz652RNQJBjM",
+    "expire_date": "2026-12-09T00:54:03.333Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "o96d6kfqqkrb9bcxwkfnce3pp82wfq4y",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSE8Bigu3fsNZIBBqgaS0q6M_65NutDtPefcFwu4rTVsg5YwZ3Zmip1-t4jpQW0H-Y7t1nnqbV3myHeFH3Twa8_0vBzu30HFUb-1dbEAWQRZkotQnHJGKZRS20JTAgBvpHAaSlEkvSaB0kSjo9B-wmTY-wPU4Dc9:1xFLmN:eQvKyc1VnySdJDN_-ETzvDmoiZdhaCO10kShEqiG8cY",
+    "expire_date": "2026-10-24T01:21:39.428Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "usc78dxmtezz8qwrt7fe56amdkixfqhp",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQAP_C2RB2EV08evcNBNhFqoYmpT0Z_25IetDrzGTeKsRtrWHrsoSJ1UWBOvyyFPNT2hD8iO0-6zy3dZmSHonebde3meV13du_QY29jm0RQiD2iDYBRXvycGb2DpMDQEGikszRSBaLvnhjC0NEJnEmUzLq8wXG6jdq:1xByXi:MICzn3gXxX4T_0KRN04Wj0G1amx_8TtFBNzbhGWYPFQ",
+    "expire_date": "2026-10-14T17:56:34.296Z"
+  }
+},
+{
+  "model": "accounts.farmerprofile",
+  "pk": 5,
+  "fields": {
+    "user": [
+      "harsh123"
+    ],
+    "full_name": "harsh bhaai vasava",
+    "phone_number": "9925105358",
+    "role": "FARMER",
+    "state": "Gujarat",
+    "district": "baroda",
+    "taluka": "dabhoi",
+    "village": "hasapura",
+    "farm_size": 5.4,
+    "primary_crops": "",
+    "preferred_language": "gu",
+    "profile_image": "profiles/paas_port-150kb.jpeg",
+    "created_at": "2026-11-21T05:34:49.615Z",
+    "updated_at": "2026-11-25T11:39:26.952Z"
+  }
+},
+{
+  "model": "locations.state",
+  "pk": 1,
+  "fields": {
+    "state_name": "Gujarat",
+    "latitude": 22.2587,
+    "longitude": 71.1924,
+    "created_at": "2026-10-03T17:25:22.865Z",
+    "updated_at": "2026-10-03T17:25:22.865Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 1,
+  "fields": {
+    "state": 1,
+    "district_name": "Valsad",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.873Z",
+    "updated_at": "2026-10-03T17:25:22.873Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 2,
+  "fields": {
+    "state": 1,
+    "district_name": "Ahmedabad",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.014Z",
+    "updated_at": "2026-10-03T17:25:23.014Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 3,
+  "fields": {
+    "state": 1,
+    "district_name": "Surat",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.180Z",
+    "updated_at": "2026-10-03T17:25:23.180Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 4,
+  "fields": {
+    "state": 1,
+    "district_name": "Rajkot",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.378Z",
+    "updated_at": "2026-10-03T17:25:23.378Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 5,
+  "fields": {
+    "state": 1,
+    "district_name": "Vadodara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.564Z",
+    "updated_at": "2026-10-03T17:25:23.564Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 6,
+  "fields": {
+    "state": 1,
+    "district_name": "Anand",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.725Z",
+    "updated_at": "2026-10-03T17:25:23.725Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 7,
+  "fields": {
+    "state": 1,
+    "district_name": "Bhavnagar",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.889Z",
+    "updated_at": "2026-10-03T17:25:23.889Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 8,
+  "fields": {
+    "state": 1,
+    "district_name": "Junagadh",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.035Z",
+    "updated_at": "2026-10-03T17:25:24.035Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 9,
+  "fields": {
+    "state": 1,
+    "district_name": "Mehsana",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.187Z",
+    "updated_at": "2026-10-03T17:25:24.187Z"
+  }
+},
+{
+  "model": "locations.district",
+  "pk": 10,
+  "fields": {
+    "state": 1,
+    "district_name": "Banaskantha",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.353Z",
+    "updated_at": "2026-10-03T17:25:24.353Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 1,
+  "fields": {
+    "district": 1,
+    "taluka_name": "Valsad",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.878Z",
+    "updated_at": "2026-10-03T17:25:22.878Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 2,
+  "fields": {
+    "district": 1,
+    "taluka_name": "Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.908Z",
+    "updated_at": "2026-10-03T17:25:22.908Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 3,
+  "fields": {
+    "district": 1,
+    "taluka_name": "Umbergaon",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.935Z",
+    "updated_at": "2026-10-03T17:25:22.935Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 4,
+  "fields": {
+    "district": 1,
+    "taluka_name": "Dharampur",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.960Z",
+    "updated_at": "2026-10-03T17:25:22.960Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 5,
+  "fields": {
+    "district": 1,
+    "taluka_name": "Kaprada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.988Z",
+    "updated_at": "2026-10-03T17:25:22.988Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 6,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Ahmedabad City",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.019Z",
+    "updated_at": "2026-10-03T17:25:23.019Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 7,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Daskroi",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.045Z",
+    "updated_at": "2026-10-03T17:25:23.045Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 8,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Sanand",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.072Z",
+    "updated_at": "2026-10-03T17:25:23.072Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 9,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Bavla",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.097Z",
+    "updated_at": "2026-10-03T17:25:23.097Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 10,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Dholka",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.126Z",
+    "updated_at": "2026-10-03T17:25:23.126Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 11,
+  "fields": {
+    "district": 2,
+    "taluka_name": "Viramgam",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.155Z",
+    "updated_at": "2026-10-03T17:25:23.155Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 12,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Surat City",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.185Z",
+    "updated_at": "2026-10-03T17:25:23.185Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 13,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Olpad",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.212Z",
+    "updated_at": "2026-10-03T17:25:23.212Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 14,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Mangrol",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.269Z",
+    "updated_at": "2026-10-03T17:25:23.269Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 15,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Mandvi",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.296Z",
+    "updated_at": "2026-10-03T17:25:23.296Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 16,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Kamrej",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.321Z",
+    "updated_at": "2026-10-03T17:25:23.321Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 17,
+  "fields": {
+    "district": 3,
+    "taluka_name": "Bardoli",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.348Z",
+    "updated_at": "2026-10-03T17:25:23.348Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 18,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Rajkot",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.384Z",
+    "updated_at": "2026-10-03T17:25:23.384Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 19,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Gondal",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.410Z",
+    "updated_at": "2026-10-03T17:25:23.410Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 20,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Jetpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.437Z",
+    "updated_at": "2026-10-03T17:25:23.437Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 21,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Dhoraji",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.464Z",
+    "updated_at": "2026-10-03T17:25:23.464Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 22,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Upleta",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.495Z",
+    "updated_at": "2026-10-03T17:25:23.495Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 23,
+  "fields": {
+    "district": 4,
+    "taluka_name": "Jasdan",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.525Z",
+    "updated_at": "2026-10-03T17:25:23.525Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 24,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Vadodara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.568Z",
+    "updated_at": "2026-10-03T17:25:23.568Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 25,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Padra",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.596Z",
+    "updated_at": "2026-10-03T17:25:23.596Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 26,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Karjan",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.622Z",
+    "updated_at": "2026-10-03T17:25:23.622Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 27,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Dabhoi",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.648Z",
+    "updated_at": "2026-10-03T17:25:23.648Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 28,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Savli",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.673Z",
+    "updated_at": "2026-10-03T17:25:23.673Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 29,
+  "fields": {
+    "district": 5,
+    "taluka_name": "Waghodia",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.700Z",
+    "updated_at": "2026-10-03T17:25:23.700Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 30,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Anand",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.730Z",
+    "updated_at": "2026-10-03T17:25:23.730Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 31,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Petlad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.758Z",
+    "updated_at": "2026-10-03T17:25:23.758Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 32,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Borsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.783Z",
+    "updated_at": "2026-10-03T17:25:23.783Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 33,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Khambhat",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.809Z",
+    "updated_at": "2026-10-03T17:25:23.809Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 34,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Tarapur",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.835Z",
+    "updated_at": "2026-10-03T17:25:23.835Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 35,
+  "fields": {
+    "district": 6,
+    "taluka_name": "Umreth",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.863Z",
+    "updated_at": "2026-10-03T17:25:23.863Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 36,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Bhavnagar",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.893Z",
+    "updated_at": "2026-10-03T17:25:23.893Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 37,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Sihor",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.915Z",
+    "updated_at": "2026-10-03T17:25:23.915Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 38,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Palitana",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.936Z",
+    "updated_at": "2026-10-03T17:25:23.936Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 39,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Talaja",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.958Z",
+    "updated_at": "2026-10-03T17:25:23.958Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 40,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Mahuva",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.979Z",
+    "updated_at": "2026-10-03T17:25:23.980Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 41,
+  "fields": {
+    "district": 7,
+    "taluka_name": "Gadhada",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:24.004Z",
+    "updated_at": "2026-10-03T17:25:24.004Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 42,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Junagadh",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.041Z",
+    "updated_at": "2026-10-03T17:25:24.041Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 43,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Keshod",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.066Z",
+    "updated_at": "2026-10-03T17:25:24.068Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 44,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Mangrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.093Z",
+    "updated_at": "2026-10-03T17:25:24.093Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 45,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Visavadar",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.119Z",
+    "updated_at": "2026-10-03T17:25:24.119Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 46,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Manavadar",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.144Z",
+    "updated_at": "2026-10-03T17:25:24.144Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 47,
+  "fields": {
+    "district": 8,
+    "taluka_name": "Malia",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.166Z",
+    "updated_at": "2026-10-03T17:25:24.166Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 48,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Mehsana",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.192Z",
+    "updated_at": "2026-10-03T17:25:24.192Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 49,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Kadi",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.214Z",
+    "updated_at": "2026-10-03T17:25:24.214Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 50,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Visnagar",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.265Z",
+    "updated_at": "2026-10-03T17:25:24.265Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 51,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Unjha",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.288Z",
+    "updated_at": "2026-10-03T17:25:24.288Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 52,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Vadnagar",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.310Z",
+    "updated_at": "2026-10-03T17:25:24.310Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 53,
+  "fields": {
+    "district": 9,
+    "taluka_name": "Vijapur",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.331Z",
+    "updated_at": "2026-10-03T17:25:24.331Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 54,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Palanpur",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.357Z",
+    "updated_at": "2026-10-03T17:25:24.357Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 55,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Deesa",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.378Z",
+    "updated_at": "2026-10-03T17:25:24.378Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 56,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Dhanera",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.400Z",
+    "updated_at": "2026-10-03T17:25:24.400Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 57,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Tharad",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.423Z",
+    "updated_at": "2026-10-03T17:25:24.423Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 58,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Vav",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.445Z",
+    "updated_at": "2026-10-03T17:25:24.445Z"
+  }
+},
+{
+  "model": "locations.taluka",
+  "pk": 59,
+  "fields": {
+    "district": 10,
+    "taluka_name": "Dantiwada",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.468Z",
+    "updated_at": "2026-10-03T17:25:24.468Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 1,
+  "fields": {
+    "taluka": 1,
+    "village_name": "Killa-Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.885Z",
+    "updated_at": "2026-10-03T17:25:22.885Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 2,
+  "fields": {
+    "taluka": 1,
+    "village_name": "Tithal",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.890Z",
+    "updated_at": "2026-10-03T17:25:22.890Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 3,
+  "fields": {
+    "taluka": 1,
+    "village_name": "Abrama",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.895Z",
+    "updated_at": "2026-10-03T17:25:22.895Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 4,
+  "fields": {
+    "taluka": 1,
+    "village_name": "Bhagdawada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.899Z",
+    "updated_at": "2026-10-03T17:25:22.899Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 5,
+  "fields": {
+    "taluka": 1,
+    "village_name": "Dungri",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.903Z",
+    "updated_at": "2026-10-03T17:25:22.903Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 6,
+  "fields": {
+    "taluka": 2,
+    "village_name": "Killa-Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.912Z",
+    "updated_at": "2026-10-03T17:25:22.912Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 7,
+  "fields": {
+    "taluka": 2,
+    "village_name": "Tithal",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.917Z",
+    "updated_at": "2026-10-03T17:25:22.917Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 8,
+  "fields": {
+    "taluka": 2,
+    "village_name": "Abrama",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.920Z",
+    "updated_at": "2026-10-03T17:25:22.922Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 9,
+  "fields": {
+    "taluka": 2,
+    "village_name": "Bhagdawada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.926Z",
+    "updated_at": "2026-10-03T17:25:22.926Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 10,
+  "fields": {
+    "taluka": 2,
+    "village_name": "Dungri",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.930Z",
+    "updated_at": "2026-10-03T17:25:22.930Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 11,
+  "fields": {
+    "taluka": 3,
+    "village_name": "Killa-Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.939Z",
+    "updated_at": "2026-10-03T17:25:22.939Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 12,
+  "fields": {
+    "taluka": 3,
+    "village_name": "Tithal",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.943Z",
+    "updated_at": "2026-10-03T17:25:22.943Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 13,
+  "fields": {
+    "taluka": 3,
+    "village_name": "Abrama",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.947Z",
+    "updated_at": "2026-10-03T17:25:22.947Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 14,
+  "fields": {
+    "taluka": 3,
+    "village_name": "Bhagdawada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.950Z",
+    "updated_at": "2026-10-03T17:25:22.950Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 15,
+  "fields": {
+    "taluka": 3,
+    "village_name": "Dungri",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.955Z",
+    "updated_at": "2026-10-03T17:25:22.955Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 16,
+  "fields": {
+    "taluka": 4,
+    "village_name": "Killa-Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.964Z",
+    "updated_at": "2026-10-03T17:25:22.964Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 17,
+  "fields": {
+    "taluka": 4,
+    "village_name": "Tithal",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.970Z",
+    "updated_at": "2026-10-03T17:25:22.970Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 18,
+  "fields": {
+    "taluka": 4,
+    "village_name": "Abrama",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.974Z",
+    "updated_at": "2026-10-03T17:25:22.974Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 19,
+  "fields": {
+    "taluka": 4,
+    "village_name": "Bhagdawada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.978Z",
+    "updated_at": "2026-10-03T17:25:22.978Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 20,
+  "fields": {
+    "taluka": 4,
+    "village_name": "Dungri",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.982Z",
+    "updated_at": "2026-10-03T17:25:22.982Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 21,
+  "fields": {
+    "taluka": 5,
+    "village_name": "Killa-Pardi",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.991Z",
+    "updated_at": "2026-10-03T17:25:22.991Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 22,
+  "fields": {
+    "taluka": 5,
+    "village_name": "Tithal",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:22.996Z",
+    "updated_at": "2026-10-03T17:25:22.996Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 23,
+  "fields": {
+    "taluka": 5,
+    "village_name": "Abrama",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:23.000Z",
+    "updated_at": "2026-10-03T17:25:23.000Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 24,
+  "fields": {
+    "taluka": 5,
+    "village_name": "Bhagdawada",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:23.004Z",
+    "updated_at": "2026-10-03T17:25:23.004Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 25,
+  "fields": {
+    "taluka": 5,
+    "village_name": "Dungri",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "created_at": "2026-10-03T17:25:23.011Z",
+    "updated_at": "2026-10-03T17:25:23.011Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 26,
+  "fields": {
+    "taluka": 6,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.023Z",
+    "updated_at": "2026-10-03T17:25:23.023Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 27,
+  "fields": {
+    "taluka": 6,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.027Z",
+    "updated_at": "2026-10-03T17:25:23.027Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 28,
+  "fields": {
+    "taluka": 6,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.032Z",
+    "updated_at": "2026-10-03T17:25:23.032Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 29,
+  "fields": {
+    "taluka": 6,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.037Z",
+    "updated_at": "2026-10-03T17:25:23.037Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 30,
+  "fields": {
+    "taluka": 6,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.040Z",
+    "updated_at": "2026-10-03T17:25:23.040Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 31,
+  "fields": {
+    "taluka": 7,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.051Z",
+    "updated_at": "2026-10-03T17:25:23.051Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 32,
+  "fields": {
+    "taluka": 7,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.054Z",
+    "updated_at": "2026-10-03T17:25:23.054Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 33,
+  "fields": {
+    "taluka": 7,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.059Z",
+    "updated_at": "2026-10-03T17:25:23.059Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 34,
+  "fields": {
+    "taluka": 7,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.064Z",
+    "updated_at": "2026-10-03T17:25:23.064Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 35,
+  "fields": {
+    "taluka": 7,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.068Z",
+    "updated_at": "2026-10-03T17:25:23.068Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 36,
+  "fields": {
+    "taluka": 8,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.076Z",
+    "updated_at": "2026-10-03T17:25:23.076Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 37,
+  "fields": {
+    "taluka": 8,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.081Z",
+    "updated_at": "2026-10-03T17:25:23.081Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 38,
+  "fields": {
+    "taluka": 8,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.086Z",
+    "updated_at": "2026-10-03T17:25:23.086Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 39,
+  "fields": {
+    "taluka": 8,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.090Z",
+    "updated_at": "2026-10-03T17:25:23.090Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 40,
+  "fields": {
+    "taluka": 8,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.093Z",
+    "updated_at": "2026-10-03T17:25:23.094Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 41,
+  "fields": {
+    "taluka": 9,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.102Z",
+    "updated_at": "2026-10-03T17:25:23.102Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 42,
+  "fields": {
+    "taluka": 9,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.106Z",
+    "updated_at": "2026-10-03T17:25:23.106Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 43,
+  "fields": {
+    "taluka": 9,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.111Z",
+    "updated_at": "2026-10-03T17:25:23.111Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 44,
+  "fields": {
+    "taluka": 9,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.116Z",
+    "updated_at": "2026-10-03T17:25:23.116Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 45,
+  "fields": {
+    "taluka": 9,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.122Z",
+    "updated_at": "2026-10-03T17:25:23.122Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 46,
+  "fields": {
+    "taluka": 10,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.130Z",
+    "updated_at": "2026-10-03T17:25:23.130Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 47,
+  "fields": {
+    "taluka": 10,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.136Z",
+    "updated_at": "2026-10-03T17:25:23.136Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 48,
+  "fields": {
+    "taluka": 10,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.141Z",
+    "updated_at": "2026-10-03T17:25:23.141Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 49,
+  "fields": {
+    "taluka": 10,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.146Z",
+    "updated_at": "2026-10-03T17:25:23.146Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 50,
+  "fields": {
+    "taluka": 10,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.150Z",
+    "updated_at": "2026-10-03T17:25:23.150Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 51,
+  "fields": {
+    "taluka": 11,
+    "village_name": "Bopal",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.159Z",
+    "updated_at": "2026-10-03T17:25:23.159Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 52,
+  "fields": {
+    "taluka": 11,
+    "village_name": "Changodar",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.163Z",
+    "updated_at": "2026-10-03T17:25:23.163Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 53,
+  "fields": {
+    "taluka": 11,
+    "village_name": "Sanand Rural",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.167Z",
+    "updated_at": "2026-10-03T17:25:23.167Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 54,
+  "fields": {
+    "taluka": 11,
+    "village_name": "Chandial",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.172Z",
+    "updated_at": "2026-10-03T17:25:23.172Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 55,
+  "fields": {
+    "taluka": 11,
+    "village_name": "Bareja",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "created_at": "2026-10-03T17:25:23.175Z",
+    "updated_at": "2026-10-03T17:25:23.175Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 56,
+  "fields": {
+    "taluka": 12,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.190Z",
+    "updated_at": "2026-10-03T17:25:23.190Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 57,
+  "fields": {
+    "taluka": 12,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.194Z",
+    "updated_at": "2026-10-03T17:25:23.194Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 58,
+  "fields": {
+    "taluka": 12,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.198Z",
+    "updated_at": "2026-10-03T17:25:23.198Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 59,
+  "fields": {
+    "taluka": 12,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.202Z",
+    "updated_at": "2026-10-03T17:25:23.202Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 60,
+  "fields": {
+    "taluka": 12,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.208Z",
+    "updated_at": "2026-10-03T17:25:23.208Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 61,
+  "fields": {
+    "taluka": 13,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.215Z",
+    "updated_at": "2026-10-03T17:25:23.215Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 62,
+  "fields": {
+    "taluka": 13,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.219Z",
+    "updated_at": "2026-10-03T17:25:23.219Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 63,
+  "fields": {
+    "taluka": 13,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.254Z",
+    "updated_at": "2026-10-03T17:25:23.254Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 64,
+  "fields": {
+    "taluka": 13,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.261Z",
+    "updated_at": "2026-10-03T17:25:23.261Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 65,
+  "fields": {
+    "taluka": 13,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.265Z",
+    "updated_at": "2026-10-03T17:25:23.266Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 66,
+  "fields": {
+    "taluka": 14,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.274Z",
+    "updated_at": "2026-10-03T17:25:23.274Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 67,
+  "fields": {
+    "taluka": 14,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.278Z",
+    "updated_at": "2026-10-03T17:25:23.278Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 68,
+  "fields": {
+    "taluka": 14,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.283Z",
+    "updated_at": "2026-10-03T17:25:23.283Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 69,
+  "fields": {
+    "taluka": 14,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.288Z",
+    "updated_at": "2026-10-03T17:25:23.288Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 70,
+  "fields": {
+    "taluka": 14,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.292Z",
+    "updated_at": "2026-10-03T17:25:23.292Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 71,
+  "fields": {
+    "taluka": 15,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.300Z",
+    "updated_at": "2026-10-03T17:25:23.300Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 72,
+  "fields": {
+    "taluka": 15,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.305Z",
+    "updated_at": "2026-10-03T17:25:23.305Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 73,
+  "fields": {
+    "taluka": 15,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.309Z",
+    "updated_at": "2026-10-03T17:25:23.309Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 74,
+  "fields": {
+    "taluka": 15,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.314Z",
+    "updated_at": "2026-10-03T17:25:23.314Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 75,
+  "fields": {
+    "taluka": 15,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.317Z",
+    "updated_at": "2026-10-03T17:25:23.317Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 76,
+  "fields": {
+    "taluka": 16,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.327Z",
+    "updated_at": "2026-10-03T17:25:23.327Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 77,
+  "fields": {
+    "taluka": 16,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.331Z",
+    "updated_at": "2026-10-03T17:25:23.331Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 78,
+  "fields": {
+    "taluka": 16,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.335Z",
+    "updated_at": "2026-10-03T17:25:23.335Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 79,
+  "fields": {
+    "taluka": 16,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.340Z",
+    "updated_at": "2026-10-03T17:25:23.340Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 80,
+  "fields": {
+    "taluka": 16,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.343Z",
+    "updated_at": "2026-10-03T17:25:23.343Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 81,
+  "fields": {
+    "taluka": 17,
+    "village_name": "Sayan",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.354Z",
+    "updated_at": "2026-10-03T17:25:23.354Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 82,
+  "fields": {
+    "taluka": 17,
+    "village_name": "Kim",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.359Z",
+    "updated_at": "2026-10-03T17:25:23.359Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 83,
+  "fields": {
+    "taluka": 17,
+    "village_name": "Mahuva",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.366Z",
+    "updated_at": "2026-10-03T17:25:23.366Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 84,
+  "fields": {
+    "taluka": 17,
+    "village_name": "Kadod",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.370Z",
+    "updated_at": "2026-10-03T17:25:23.370Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 85,
+  "fields": {
+    "taluka": 17,
+    "village_name": "Palsana",
+    "latitude": 21.1702,
+    "longitude": 72.8311,
+    "created_at": "2026-10-03T17:25:23.374Z",
+    "updated_at": "2026-10-03T17:25:23.374Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 86,
+  "fields": {
+    "taluka": 18,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.388Z",
+    "updated_at": "2026-10-03T17:25:23.388Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 87,
+  "fields": {
+    "taluka": 18,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.392Z",
+    "updated_at": "2026-10-03T17:25:23.392Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 88,
+  "fields": {
+    "taluka": 18,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.396Z",
+    "updated_at": "2026-10-03T17:25:23.396Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 89,
+  "fields": {
+    "taluka": 18,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.400Z",
+    "updated_at": "2026-10-03T17:25:23.400Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 90,
+  "fields": {
+    "taluka": 18,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.405Z",
+    "updated_at": "2026-10-03T17:25:23.405Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 91,
+  "fields": {
+    "taluka": 19,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.414Z",
+    "updated_at": "2026-10-03T17:25:23.414Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 92,
+  "fields": {
+    "taluka": 19,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.418Z",
+    "updated_at": "2026-10-03T17:25:23.418Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 93,
+  "fields": {
+    "taluka": 19,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.423Z",
+    "updated_at": "2026-10-03T17:25:23.423Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 94,
+  "fields": {
+    "taluka": 19,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.426Z",
+    "updated_at": "2026-10-03T17:25:23.427Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 95,
+  "fields": {
+    "taluka": 19,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.432Z",
+    "updated_at": "2026-10-03T17:25:23.432Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 96,
+  "fields": {
+    "taluka": 20,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.441Z",
+    "updated_at": "2026-10-03T17:25:23.442Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 97,
+  "fields": {
+    "taluka": 20,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.446Z",
+    "updated_at": "2026-10-03T17:25:23.446Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 98,
+  "fields": {
+    "taluka": 20,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.450Z",
+    "updated_at": "2026-10-03T17:25:23.450Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 99,
+  "fields": {
+    "taluka": 20,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.454Z",
+    "updated_at": "2026-10-03T17:25:23.454Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 100,
+  "fields": {
+    "taluka": 20,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.459Z",
+    "updated_at": "2026-10-03T17:25:23.459Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 101,
+  "fields": {
+    "taluka": 21,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.469Z",
+    "updated_at": "2026-10-03T17:25:23.469Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 102,
+  "fields": {
+    "taluka": 21,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.475Z",
+    "updated_at": "2026-10-03T17:25:23.475Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 103,
+  "fields": {
+    "taluka": 21,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.479Z",
+    "updated_at": "2026-10-03T17:25:23.479Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 104,
+  "fields": {
+    "taluka": 21,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.485Z",
+    "updated_at": "2026-10-03T17:25:23.485Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 105,
+  "fields": {
+    "taluka": 21,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.490Z",
+    "updated_at": "2026-10-03T17:25:23.490Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 106,
+  "fields": {
+    "taluka": 22,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.501Z",
+    "updated_at": "2026-10-03T17:25:23.501Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 107,
+  "fields": {
+    "taluka": 22,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.506Z",
+    "updated_at": "2026-10-03T17:25:23.507Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 108,
+  "fields": {
+    "taluka": 22,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.511Z",
+    "updated_at": "2026-10-03T17:25:23.511Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 109,
+  "fields": {
+    "taluka": 22,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.516Z",
+    "updated_at": "2026-10-03T17:25:23.516Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 110,
+  "fields": {
+    "taluka": 22,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.521Z",
+    "updated_at": "2026-10-03T17:25:23.521Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 111,
+  "fields": {
+    "taluka": 23,
+    "village_name": "Kuvadva",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.532Z",
+    "updated_at": "2026-10-03T17:25:23.532Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 112,
+  "fields": {
+    "taluka": 23,
+    "village_name": "Ribda",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.541Z",
+    "updated_at": "2026-10-03T17:25:23.541Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 113,
+  "fields": {
+    "taluka": 23,
+    "village_name": "Shapar",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.547Z",
+    "updated_at": "2026-10-03T17:25:23.547Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 114,
+  "fields": {
+    "taluka": 23,
+    "village_name": "Bhadla",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.551Z",
+    "updated_at": "2026-10-03T17:25:23.551Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 115,
+  "fields": {
+    "taluka": 23,
+    "village_name": "Virpur",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "created_at": "2026-10-03T17:25:23.557Z",
+    "updated_at": "2026-10-03T17:25:23.557Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 116,
+  "fields": {
+    "taluka": 24,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.572Z",
+    "updated_at": "2026-10-03T17:25:23.573Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 117,
+  "fields": {
+    "taluka": 24,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.577Z",
+    "updated_at": "2026-10-03T17:25:23.577Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 118,
+  "fields": {
+    "taluka": 24,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.583Z",
+    "updated_at": "2026-10-03T17:25:23.583Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 119,
+  "fields": {
+    "taluka": 24,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.587Z",
+    "updated_at": "2026-10-03T17:25:23.587Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 120,
+  "fields": {
+    "taluka": 24,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.591Z",
+    "updated_at": "2026-10-03T17:25:23.591Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 121,
+  "fields": {
+    "taluka": 25,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.599Z",
+    "updated_at": "2026-10-03T17:25:23.599Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 122,
+  "fields": {
+    "taluka": 25,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.604Z",
+    "updated_at": "2026-10-03T17:25:23.604Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 123,
+  "fields": {
+    "taluka": 25,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.609Z",
+    "updated_at": "2026-10-03T17:25:23.609Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 124,
+  "fields": {
+    "taluka": 25,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.613Z",
+    "updated_at": "2026-10-03T17:25:23.614Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 125,
+  "fields": {
+    "taluka": 25,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.618Z",
+    "updated_at": "2026-10-03T17:25:23.618Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 126,
+  "fields": {
+    "taluka": 26,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.626Z",
+    "updated_at": "2026-10-03T17:25:23.626Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 127,
+  "fields": {
+    "taluka": 26,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.630Z",
+    "updated_at": "2026-10-03T17:25:23.630Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 128,
+  "fields": {
+    "taluka": 26,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.636Z",
+    "updated_at": "2026-10-03T17:25:23.636Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 129,
+  "fields": {
+    "taluka": 26,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.640Z",
+    "updated_at": "2026-10-03T17:25:23.640Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 130,
+  "fields": {
+    "taluka": 26,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.643Z",
+    "updated_at": "2026-10-03T17:25:23.643Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 131,
+  "fields": {
+    "taluka": 27,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.652Z",
+    "updated_at": "2026-10-03T17:25:23.652Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 132,
+  "fields": {
+    "taluka": 27,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.655Z",
+    "updated_at": "2026-10-03T17:25:23.655Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 133,
+  "fields": {
+    "taluka": 27,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.660Z",
+    "updated_at": "2026-10-03T17:25:23.660Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 134,
+  "fields": {
+    "taluka": 27,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.665Z",
+    "updated_at": "2026-10-03T17:25:23.665Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 135,
+  "fields": {
+    "taluka": 27,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.669Z",
+    "updated_at": "2026-10-03T17:25:23.669Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 136,
+  "fields": {
+    "taluka": 28,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.678Z",
+    "updated_at": "2026-10-03T17:25:23.678Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 137,
+  "fields": {
+    "taluka": 28,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.682Z",
+    "updated_at": "2026-10-03T17:25:23.682Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 138,
+  "fields": {
+    "taluka": 28,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.687Z",
+    "updated_at": "2026-10-03T17:25:23.687Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 139,
+  "fields": {
+    "taluka": 28,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.691Z",
+    "updated_at": "2026-10-03T17:25:23.691Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 140,
+  "fields": {
+    "taluka": 28,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.696Z",
+    "updated_at": "2026-10-03T17:25:23.696Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 141,
+  "fields": {
+    "taluka": 29,
+    "village_name": "Chhani",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.704Z",
+    "updated_at": "2026-10-03T17:25:23.704Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 142,
+  "fields": {
+    "taluka": 29,
+    "village_name": "Atladara",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.709Z",
+    "updated_at": "2026-10-03T17:25:23.709Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 143,
+  "fields": {
+    "taluka": 29,
+    "village_name": "Jarod",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.714Z",
+    "updated_at": "2026-10-03T17:25:23.714Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 144,
+  "fields": {
+    "taluka": 29,
+    "village_name": "Por",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.717Z",
+    "updated_at": "2026-10-03T17:25:23.717Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 145,
+  "fields": {
+    "taluka": 29,
+    "village_name": "Mobha",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "created_at": "2026-10-03T17:25:23.721Z",
+    "updated_at": "2026-10-03T17:25:23.721Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 146,
+  "fields": {
+    "taluka": 30,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.736Z",
+    "updated_at": "2026-10-03T17:25:23.736Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 147,
+  "fields": {
+    "taluka": 30,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.740Z",
+    "updated_at": "2026-10-03T17:25:23.740Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 148,
+  "fields": {
+    "taluka": 30,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.744Z",
+    "updated_at": "2026-10-03T17:25:23.744Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 149,
+  "fields": {
+    "taluka": 30,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.749Z",
+    "updated_at": "2026-10-03T17:25:23.749Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 150,
+  "fields": {
+    "taluka": 30,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.752Z",
+    "updated_at": "2026-10-03T17:25:23.752Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 151,
+  "fields": {
+    "taluka": 31,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.762Z",
+    "updated_at": "2026-10-03T17:25:23.762Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 152,
+  "fields": {
+    "taluka": 31,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.767Z",
+    "updated_at": "2026-10-03T17:25:23.767Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 153,
+  "fields": {
+    "taluka": 31,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.770Z",
+    "updated_at": "2026-10-03T17:25:23.771Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 154,
+  "fields": {
+    "taluka": 31,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.775Z",
+    "updated_at": "2026-10-03T17:25:23.775Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 155,
+  "fields": {
+    "taluka": 31,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.778Z",
+    "updated_at": "2026-10-03T17:25:23.778Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 156,
+  "fields": {
+    "taluka": 32,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.787Z",
+    "updated_at": "2026-10-03T17:25:23.787Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 157,
+  "fields": {
+    "taluka": 32,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.792Z",
+    "updated_at": "2026-10-03T17:25:23.792Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 158,
+  "fields": {
+    "taluka": 32,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.796Z",
+    "updated_at": "2026-10-03T17:25:23.796Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 159,
+  "fields": {
+    "taluka": 32,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.799Z",
+    "updated_at": "2026-10-03T17:25:23.799Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 160,
+  "fields": {
+    "taluka": 32,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.804Z",
+    "updated_at": "2026-10-03T17:25:23.804Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 161,
+  "fields": {
+    "taluka": 33,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.813Z",
+    "updated_at": "2026-10-03T17:25:23.813Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 162,
+  "fields": {
+    "taluka": 33,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.817Z",
+    "updated_at": "2026-10-03T17:25:23.817Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 163,
+  "fields": {
+    "taluka": 33,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.821Z",
+    "updated_at": "2026-10-03T17:25:23.821Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 164,
+  "fields": {
+    "taluka": 33,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.825Z",
+    "updated_at": "2026-10-03T17:25:23.825Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 165,
+  "fields": {
+    "taluka": 33,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.831Z",
+    "updated_at": "2026-10-03T17:25:23.831Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 166,
+  "fields": {
+    "taluka": 34,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.840Z",
+    "updated_at": "2026-10-03T17:25:23.840Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 167,
+  "fields": {
+    "taluka": 34,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.845Z",
+    "updated_at": "2026-10-03T17:25:23.845Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 168,
+  "fields": {
+    "taluka": 34,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.849Z",
+    "updated_at": "2026-10-03T17:25:23.849Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 169,
+  "fields": {
+    "taluka": 34,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.854Z",
+    "updated_at": "2026-10-03T17:25:23.854Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 170,
+  "fields": {
+    "taluka": 34,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.859Z",
+    "updated_at": "2026-10-03T17:25:23.859Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 171,
+  "fields": {
+    "taluka": 35,
+    "village_name": "Mogri",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.867Z",
+    "updated_at": "2026-10-03T17:25:23.867Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 172,
+  "fields": {
+    "taluka": 35,
+    "village_name": "Vasad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.870Z",
+    "updated_at": "2026-10-03T17:25:23.870Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 173,
+  "fields": {
+    "taluka": 35,
+    "village_name": "Karamsad",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.874Z",
+    "updated_at": "2026-10-03T17:25:23.874Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 174,
+  "fields": {
+    "taluka": 35,
+    "village_name": "Vallabh Vidyanagar",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.879Z",
+    "updated_at": "2026-10-03T17:25:23.879Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 175,
+  "fields": {
+    "taluka": 35,
+    "village_name": "Bakrol",
+    "latitude": 22.5645,
+    "longitude": 72.9289,
+    "created_at": "2026-10-03T17:25:23.883Z",
+    "updated_at": "2026-10-03T17:25:23.883Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 176,
+  "fields": {
+    "taluka": 36,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.897Z",
+    "updated_at": "2026-10-03T17:25:23.897Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 177,
+  "fields": {
+    "taluka": 36,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.902Z",
+    "updated_at": "2026-10-03T17:25:23.902Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 178,
+  "fields": {
+    "taluka": 36,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.905Z",
+    "updated_at": "2026-10-03T17:25:23.905Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 179,
+  "fields": {
+    "taluka": 36,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.911Z",
+    "updated_at": "2026-10-03T17:25:23.911Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 180,
+  "fields": {
+    "taluka": 37,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.919Z",
+    "updated_at": "2026-10-03T17:25:23.919Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 181,
+  "fields": {
+    "taluka": 37,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.924Z",
+    "updated_at": "2026-10-03T17:25:23.924Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 182,
+  "fields": {
+    "taluka": 37,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.928Z",
+    "updated_at": "2026-10-03T17:25:23.928Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 183,
+  "fields": {
+    "taluka": 37,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.932Z",
+    "updated_at": "2026-10-03T17:25:23.932Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 184,
+  "fields": {
+    "taluka": 38,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.941Z",
+    "updated_at": "2026-10-03T17:25:23.941Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 185,
+  "fields": {
+    "taluka": 38,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.945Z",
+    "updated_at": "2026-10-03T17:25:23.945Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 186,
+  "fields": {
+    "taluka": 38,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.949Z",
+    "updated_at": "2026-10-03T17:25:23.949Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 187,
+  "fields": {
+    "taluka": 38,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.953Z",
+    "updated_at": "2026-10-03T17:25:23.953Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 188,
+  "fields": {
+    "taluka": 39,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.963Z",
+    "updated_at": "2026-10-03T17:25:23.963Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 189,
+  "fields": {
+    "taluka": 39,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.966Z",
+    "updated_at": "2026-10-03T17:25:23.966Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 190,
+  "fields": {
+    "taluka": 39,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.971Z",
+    "updated_at": "2026-10-03T17:25:23.971Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 191,
+  "fields": {
+    "taluka": 39,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.975Z",
+    "updated_at": "2026-10-03T17:25:23.975Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 192,
+  "fields": {
+    "taluka": 40,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.985Z",
+    "updated_at": "2026-10-03T17:25:23.985Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 193,
+  "fields": {
+    "taluka": 40,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.989Z",
+    "updated_at": "2026-10-03T17:25:23.989Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 194,
+  "fields": {
+    "taluka": 40,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.993Z",
+    "updated_at": "2026-10-03T17:25:23.993Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 195,
+  "fields": {
+    "taluka": 40,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:23.998Z",
+    "updated_at": "2026-10-03T17:25:23.998Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 196,
+  "fields": {
+    "taluka": 41,
+    "village_name": "Vartej",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:24.009Z",
+    "updated_at": "2026-10-03T17:25:24.009Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 197,
+  "fields": {
+    "taluka": 41,
+    "village_name": "Bhandariya",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:24.015Z",
+    "updated_at": "2026-10-03T17:25:24.015Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 198,
+  "fields": {
+    "taluka": 41,
+    "village_name": "Songadh",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:24.021Z",
+    "updated_at": "2026-10-03T17:25:24.021Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 199,
+  "fields": {
+    "taluka": 41,
+    "village_name": "Trapaj",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "created_at": "2026-10-03T17:25:24.027Z",
+    "updated_at": "2026-10-03T17:25:24.027Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 200,
+  "fields": {
+    "taluka": 42,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.047Z",
+    "updated_at": "2026-10-03T17:25:24.047Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 201,
+  "fields": {
+    "taluka": 42,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.052Z",
+    "updated_at": "2026-10-03T17:25:24.052Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 202,
+  "fields": {
+    "taluka": 42,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.056Z",
+    "updated_at": "2026-10-03T17:25:24.056Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 203,
+  "fields": {
+    "taluka": 42,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.062Z",
+    "updated_at": "2026-10-03T17:25:24.062Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 204,
+  "fields": {
+    "taluka": 43,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.072Z",
+    "updated_at": "2026-10-03T17:25:24.072Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 205,
+  "fields": {
+    "taluka": 43,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.078Z",
+    "updated_at": "2026-10-03T17:25:24.078Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 206,
+  "fields": {
+    "taluka": 43,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.084Z",
+    "updated_at": "2026-10-03T17:25:24.084Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 207,
+  "fields": {
+    "taluka": 43,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.089Z",
+    "updated_at": "2026-10-03T17:25:24.089Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 208,
+  "fields": {
+    "taluka": 44,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.098Z",
+    "updated_at": "2026-10-03T17:25:24.098Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 209,
+  "fields": {
+    "taluka": 44,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.102Z",
+    "updated_at": "2026-10-03T17:25:24.102Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 210,
+  "fields": {
+    "taluka": 44,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.109Z",
+    "updated_at": "2026-10-03T17:25:24.109Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 211,
+  "fields": {
+    "taluka": 44,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.114Z",
+    "updated_at": "2026-10-03T17:25:24.114Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 212,
+  "fields": {
+    "taluka": 45,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.124Z",
+    "updated_at": "2026-10-03T17:25:24.124Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 213,
+  "fields": {
+    "taluka": 45,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.130Z",
+    "updated_at": "2026-10-03T17:25:24.130Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 214,
+  "fields": {
+    "taluka": 45,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.136Z",
+    "updated_at": "2026-10-03T17:25:24.136Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 215,
+  "fields": {
+    "taluka": 45,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.140Z",
+    "updated_at": "2026-10-03T17:25:24.140Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 216,
+  "fields": {
+    "taluka": 46,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.148Z",
+    "updated_at": "2026-10-03T17:25:24.148Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 217,
+  "fields": {
+    "taluka": 46,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.151Z",
+    "updated_at": "2026-10-03T17:25:24.153Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 218,
+  "fields": {
+    "taluka": 46,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.157Z",
+    "updated_at": "2026-10-03T17:25:24.157Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 219,
+  "fields": {
+    "taluka": 46,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.161Z",
+    "updated_at": "2026-10-03T17:25:24.161Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 220,
+  "fields": {
+    "taluka": 47,
+    "village_name": "Vadal",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.170Z",
+    "updated_at": "2026-10-03T17:25:24.170Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 221,
+  "fields": {
+    "taluka": 47,
+    "village_name": "Bilkha",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.174Z",
+    "updated_at": "2026-10-03T17:25:24.174Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 222,
+  "fields": {
+    "taluka": 47,
+    "village_name": "Khamdhrol",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.179Z",
+    "updated_at": "2026-10-03T17:25:24.179Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 223,
+  "fields": {
+    "taluka": 47,
+    "village_name": "Sil",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "created_at": "2026-10-03T17:25:24.183Z",
+    "updated_at": "2026-10-03T17:25:24.183Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 224,
+  "fields": {
+    "taluka": 48,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.196Z",
+    "updated_at": "2026-10-03T17:25:24.196Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 225,
+  "fields": {
+    "taluka": 48,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.200Z",
+    "updated_at": "2026-10-03T17:25:24.200Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 226,
+  "fields": {
+    "taluka": 48,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.204Z",
+    "updated_at": "2026-10-03T17:25:24.204Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 227,
+  "fields": {
+    "taluka": 48,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.209Z",
+    "updated_at": "2026-10-03T17:25:24.209Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 228,
+  "fields": {
+    "taluka": 49,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.218Z",
+    "updated_at": "2026-10-03T17:25:24.218Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 229,
+  "fields": {
+    "taluka": 49,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.222Z",
+    "updated_at": "2026-10-03T17:25:24.222Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 230,
+  "fields": {
+    "taluka": 49,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.226Z",
+    "updated_at": "2026-10-03T17:25:24.226Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 231,
+  "fields": {
+    "taluka": 49,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.229Z",
+    "updated_at": "2026-10-03T17:25:24.229Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 232,
+  "fields": {
+    "taluka": 50,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.269Z",
+    "updated_at": "2026-10-03T17:25:24.269Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 233,
+  "fields": {
+    "taluka": 50,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.274Z",
+    "updated_at": "2026-10-03T17:25:24.274Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 234,
+  "fields": {
+    "taluka": 50,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.278Z",
+    "updated_at": "2026-10-03T17:25:24.278Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 235,
+  "fields": {
+    "taluka": 50,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.283Z",
+    "updated_at": "2026-10-03T17:25:24.283Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 236,
+  "fields": {
+    "taluka": 51,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.292Z",
+    "updated_at": "2026-10-03T17:25:24.292Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 237,
+  "fields": {
+    "taluka": 51,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.296Z",
+    "updated_at": "2026-10-03T17:25:24.296Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 238,
+  "fields": {
+    "taluka": 51,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.301Z",
+    "updated_at": "2026-10-03T17:25:24.301Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 239,
+  "fields": {
+    "taluka": 51,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.305Z",
+    "updated_at": "2026-10-03T17:25:24.305Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 240,
+  "fields": {
+    "taluka": 52,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.314Z",
+    "updated_at": "2026-10-03T17:25:24.314Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 241,
+  "fields": {
+    "taluka": 52,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.319Z",
+    "updated_at": "2026-10-03T17:25:24.319Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 242,
+  "fields": {
+    "taluka": 52,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.323Z",
+    "updated_at": "2026-10-03T17:25:24.323Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 243,
+  "fields": {
+    "taluka": 52,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.326Z",
+    "updated_at": "2026-10-03T17:25:24.326Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 244,
+  "fields": {
+    "taluka": 53,
+    "village_name": "Panchot",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.336Z",
+    "updated_at": "2026-10-03T17:25:24.336Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 245,
+  "fields": {
+    "taluka": 53,
+    "village_name": "Kheralu",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.341Z",
+    "updated_at": "2026-10-03T17:25:24.341Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 246,
+  "fields": {
+    "taluka": 53,
+    "village_name": "Motidau",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.345Z",
+    "updated_at": "2026-10-03T17:25:24.345Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 247,
+  "fields": {
+    "taluka": 53,
+    "village_name": "Nandasan",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "created_at": "2026-10-03T17:25:24.349Z",
+    "updated_at": "2026-10-03T17:25:24.349Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 248,
+  "fields": {
+    "taluka": 54,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.362Z",
+    "updated_at": "2026-10-03T17:25:24.362Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 249,
+  "fields": {
+    "taluka": 54,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.365Z",
+    "updated_at": "2026-10-03T17:25:24.365Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 250,
+  "fields": {
+    "taluka": 54,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.369Z",
+    "updated_at": "2026-10-03T17:25:24.369Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 251,
+  "fields": {
+    "taluka": 54,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.374Z",
+    "updated_at": "2026-10-03T17:25:24.374Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 252,
+  "fields": {
+    "taluka": 55,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.383Z",
+    "updated_at": "2026-10-03T17:25:24.383Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 253,
+  "fields": {
+    "taluka": 55,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.388Z",
+    "updated_at": "2026-10-03T17:25:24.388Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 254,
+  "fields": {
+    "taluka": 55,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.392Z",
+    "updated_at": "2026-10-03T17:25:24.392Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 255,
+  "fields": {
+    "taluka": 55,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.396Z",
+    "updated_at": "2026-10-03T17:25:24.396Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 256,
+  "fields": {
+    "taluka": 56,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.405Z",
+    "updated_at": "2026-10-03T17:25:24.405Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 257,
+  "fields": {
+    "taluka": 56,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.410Z",
+    "updated_at": "2026-10-03T17:25:24.410Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 258,
+  "fields": {
+    "taluka": 56,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.414Z",
+    "updated_at": "2026-10-03T17:25:24.414Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 259,
+  "fields": {
+    "taluka": 56,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.419Z",
+    "updated_at": "2026-10-03T17:25:24.419Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 260,
+  "fields": {
+    "taluka": 57,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.428Z",
+    "updated_at": "2026-10-03T17:25:24.428Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 261,
+  "fields": {
+    "taluka": 57,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.432Z",
+    "updated_at": "2026-10-03T17:25:24.432Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 262,
+  "fields": {
+    "taluka": 57,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.437Z",
+    "updated_at": "2026-10-03T17:25:24.437Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 263,
+  "fields": {
+    "taluka": 57,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.441Z",
+    "updated_at": "2026-10-03T17:25:24.441Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 264,
+  "fields": {
+    "taluka": 58,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.448Z",
+    "updated_at": "2026-10-03T17:25:24.448Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 265,
+  "fields": {
+    "taluka": 58,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.453Z",
+    "updated_at": "2026-10-03T17:25:24.453Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 266,
+  "fields": {
+    "taluka": 58,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.458Z",
+    "updated_at": "2026-10-03T17:25:24.458Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 267,
+  "fields": {
+    "taluka": 58,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.463Z",
+    "updated_at": "2026-10-03T17:25:24.463Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 268,
+  "fields": {
+    "taluka": 59,
+    "village_name": "Chandisar",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.473Z",
+    "updated_at": "2026-10-03T17:25:24.473Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 269,
+  "fields": {
+    "taluka": 59,
+    "village_name": "Gadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.477Z",
+    "updated_at": "2026-10-03T17:25:24.477Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 270,
+  "fields": {
+    "taluka": 59,
+    "village_name": "Bhildi",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.481Z",
+    "updated_at": "2026-10-03T17:25:24.481Z"
+  }
+},
+{
+  "model": "locations.village",
+  "pk": 271,
+  "fields": {
+    "taluka": 59,
+    "village_name": "Malagadh",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "created_at": "2026-10-03T17:25:24.486Z",
+    "updated_at": "2026-10-03T17:25:24.486Z"
+  }
+},
+{
+  "model": "soil.district",
+  "pk": 1,
+  "fields": {
+    "state": "gujarat",
+    "district_name": "valsad"
+  }
+},
+{
+  "model": "soil.district",
+  "pk": 2,
+  "fields": {
+    "state": "gujarat",
+    "district_name": "ahemdabad"
+  }
+},
+{
+  "model": "soil.district",
+  "pk": 3,
+  "fields": {
+    "state": "gujarat",
+    "district_name": "rajkot"
+  }
+},
+{
+  "model": "soil.district",
+  "pk": 4,
+  "fields": {
+    "state": "gujarat",
+    "district_name": "surat"
+  }
+},
+{
+  "model": "soil.district",
+  "pk": 5,
+  "fields": {
+    "state": "gujarat",
+    "district_name": "vadodara"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 1,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Valsad",
+    "taluka": "Pardi",
+    "village": "Killa-Pardi",
+    "soil_name": "Coastal Alluvial Loam",
+    "soil_type": "Alluvial",
+    "soil_texture": "Sandy Clay Loam",
+    "soil_ph": 6.8,
+    "electrical_conductivity": 0.45,
+    "organic_carbon": 0.72,
+    "nitrogen": 310.0,
+    "phosphorus": 18.5,
+    "potassium": 210.0,
+    "sulphur": 14.0,
+    "zinc": 0.85,
+    "iron": 5.2,
+    "boron": 0.6,
+    "sand_percentage": 45.0,
+    "silt_percentage": 25.0,
+    "clay_percentage": 30.0,
+    "sample_date": "2024-05-15",
+    "data_source": "Gujarat Soil Health Card Scheme",
+    "remarks": "Healthy balanced soil suitable for mango orchards and kharif paddy.",
+    "created_at": "2026-10-03T17:25:24.580Z",
+    "updated_at": "2026-10-03T17:25:24.580Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 2,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "Sanand",
+    "village": "Sanand Rural",
+    "soil_name": "Medium Black Soil",
+    "soil_type": "Black",
+    "soil_texture": "Clayey",
+    "soil_ph": 7.8,
+    "electrical_conductivity": 0.95,
+    "organic_carbon": 0.42,
+    "nitrogen": 210.0,
+    "phosphorus": 8.5,
+    "potassium": 290.0,
+    "sulphur": 9.0,
+    "zinc": 0.45,
+    "iron": 3.8,
+    "boron": 0.4,
+    "sand_percentage": 20.0,
+    "silt_percentage": 30.0,
+    "clay_percentage": 50.0,
+    "sample_date": "2024-06-02",
+    "data_source": "District Agriculture Office Ahmedabad",
+    "remarks": "Low in Nitrogen, Phosphorus, and Organic Carbon. High moisture retention.",
+    "created_at": "2026-10-03T17:25:24.587Z",
+    "updated_at": "2026-10-03T17:25:24.587Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 3,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": "Gondal",
+    "village": "Ribda",
+    "soil_name": "Deep Black Soil",
+    "soil_type": "Black",
+    "soil_texture": "Clay Loam",
+    "soil_ph": 7.4,
+    "electrical_conductivity": 0.6,
+    "organic_carbon": 0.58,
+    "nitrogen": 260.0,
+    "phosphorus": 14.0,
+    "potassium": 340.0,
+    "sulphur": 12.0,
+    "zinc": 0.62,
+    "iron": 4.1,
+    "boron": 0.52,
+    "sand_percentage": 30.0,
+    "silt_percentage": 30.0,
+    "clay_percentage": 40.0,
+    "sample_date": "2024-06-20",
+    "data_source": "Saurashtra University Agricultural Dept",
+    "remarks": "Prime soil for Bt cotton and groundnut cultivation.",
+    "created_at": "2026-10-03T17:25:24.591Z",
+    "updated_at": "2026-10-03T17:25:24.591Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 4,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "Bardoli",
+    "village": "Kadod",
+    "soil_name": "Heavy Black Alluvium",
+    "soil_type": "Black",
+    "soil_texture": "Heavy Clay",
+    "soil_ph": 7.2,
+    "electrical_conductivity": 0.5,
+    "organic_carbon": 0.85,
+    "nitrogen": 340.0,
+    "phosphorus": 22.0,
+    "potassium": 280.0,
+    "sulphur": 16.0,
+    "zinc": 0.9,
+    "iron": 6.0,
+    "boron": 0.65,
+    "sand_percentage": 15.0,
+    "silt_percentage": 35.0,
+    "clay_percentage": 50.0,
+    "sample_date": "2024-04-10",
+    "data_source": "Surat District Cooperative Dairy & Agri Lab",
+    "remarks": "Excellent nutrient profile, high organic content, ideal for sugarcane.",
+    "created_at": "2026-10-03T17:25:24.596Z",
+    "updated_at": "2026-10-03T17:25:24.596Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 5,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Mehsana",
+    "taluka": "Unjha",
+    "village": "Kheralu",
+    "soil_name": "Sandy Loam Alluvium",
+    "soil_type": "Sandy Loam",
+    "soil_texture": "Sandy Loam",
+    "soil_ph": 7.6,
+    "electrical_conductivity": 0.4,
+    "organic_carbon": 0.35,
+    "nitrogen": 190.0,
+    "phosphorus": 12.0,
+    "potassium": 160.0,
+    "sulphur": 8.0,
+    "zinc": 0.5,
+    "iron": 3.2,
+    "boron": 0.38,
+    "sand_percentage": 65.0,
+    "silt_percentage": 20.0,
+    "clay_percentage": 15.0,
+    "sample_date": "2024-05-28",
+    "data_source": "North Gujarat Agro Research Station",
+    "remarks": "Light soil with fast drainage. Ideal for cumin, mustard, and castor with drip irrigation.",
+    "created_at": "2026-10-03T17:25:24.601Z",
+    "updated_at": "2026-10-03T17:25:24.601Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 6,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Dahod",
+    "taluka": null,
+    "village": null,
+    "soil_name": null,
+    "soil_type": "Red",
+    "soil_texture": null,
+    "soil_ph": 7.0,
+    "electrical_conductivity": null,
+    "organic_carbon": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sulphur": null,
+    "zinc": null,
+    "iron": null,
+    "boron": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "sample_date": null,
+    "data_source": "Soil Health Card / Field Test",
+    "remarks": null,
+    "created_at": "2026-10-03T17:31:14.878Z",
+    "updated_at": "2026-10-03T17:31:14.878Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 7,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Dahod",
+    "taluka": null,
+    "village": null,
+    "soil_name": null,
+    "soil_type": "Red",
+    "soil_texture": null,
+    "soil_ph": 7.0,
+    "electrical_conductivity": null,
+    "organic_carbon": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sulphur": null,
+    "zinc": null,
+    "iron": null,
+    "boron": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "sample_date": null,
+    "data_source": "Soil Health Card / Field Test",
+    "remarks": null,
+    "created_at": "2026-10-03T17:31:30.290Z",
+    "updated_at": "2026-10-03T17:31:30.290Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 8,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Dahod",
+    "taluka": null,
+    "village": null,
+    "soil_name": null,
+    "soil_type": "Red",
+    "soil_texture": null,
+    "soil_ph": 7.0,
+    "electrical_conductivity": null,
+    "organic_carbon": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sulphur": null,
+    "zinc": null,
+    "iron": null,
+    "boron": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "sample_date": null,
+    "data_source": "Soil Health Card / Field Test",
+    "remarks": null,
+    "created_at": "2026-10-03T17:32:08.133Z",
+    "updated_at": "2026-10-03T17:32:08.133Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 9,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Dahod",
+    "taluka": null,
+    "village": null,
+    "soil_name": null,
+    "soil_type": "Red",
+    "soil_texture": null,
+    "soil_ph": 7.0,
+    "electrical_conductivity": null,
+    "organic_carbon": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sulphur": null,
+    "zinc": null,
+    "iron": null,
+    "boron": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "sample_date": null,
+    "data_source": "Soil Health Card / Field Test",
+    "remarks": null,
+    "created_at": "2026-10-03T17:32:20.189Z",
+    "updated_at": "2026-10-03T17:32:20.189Z"
+  }
+},
+{
+  "model": "soil.soilrecord",
+  "pk": 10,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Dahod",
+    "taluka": null,
+    "village": null,
+    "soil_name": null,
+    "soil_type": "Red",
+    "soil_texture": null,
+    "soil_ph": 7.0,
+    "electrical_conductivity": null,
+    "organic_carbon": null,
+    "nitrogen": null,
+    "phosphorus": null,
+    "potassium": null,
+    "sulphur": null,
+    "zinc": null,
+    "iron": null,
+    "boron": null,
+    "sand_percentage": null,
+    "silt_percentage": null,
+    "clay_percentage": null,
+    "sample_date": null,
+    "data_source": "Soil Health Card / Field Test",
+    "remarks": null,
+    "created_at": "2026-10-03T17:32:42.674Z",
+    "updated_at": "2026-10-03T17:32:42.674Z"
+  }
+},
+{
+  "model": "crops.cropdata",
+  "pk": 1,
+  "fields": {
+    "state": "gujarat",
+    "district": "vasad",
+    "crop_name": "paddy",
+    "growing_season": "kharif",
+    "crop_duration_days": 130,
+    "illustrative_yield_kg_ha": 3000.0
+  }
+},
+{
+  "model": "crops.cropdata",
+  "pk": 2,
+  "fields": {
+    "state": "gujarat",
+    "district": "ahemdabad",
+    "crop_name": "wheat",
+    "growing_season": "rabi",
+    "crop_duration_days": 120,
+    "illustrative_yield_kg_ha": 3500.0
+  }
+},
+{
+  "model": "crops.cropdata",
+  "pk": 3,
+  "fields": {
+    "state": "gujarat",
+    "district": "surat",
+    "crop_name": "sugarcane",
+    "growing_season": "annual",
+    "crop_duration_days": 365,
+    "illustrative_yield_kg_ha": 75000.0
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 1,
+  "fields": {
+    "crop_name": "Cotton",
+    "scientific_name": "Gossypium hirsutum",
+    "crop_category": "Fiber",
+    "crop_description": "Major commercial cash crop of Gujarat, widely grown in Saurashtra and Central Gujarat.",
+    "growing_season": "Kharif",
+    "crop_duration_days": 160,
+    "suitable_soil": "Black soil, Medium Black, Alluvial",
+    "suitable_ph_min": 6.5,
+    "suitable_ph_max": 8.0,
+    "temperature_min": 21.0,
+    "temperature_max": 35.0,
+    "water_requirement": "Medium",
+    "rainfall_requirement": "500-1000 mm",
+    "fertilizer_requirement": "120:60:60 N:P2O5:K2O kg/ha",
+    "sowing_period": "June - July",
+    "harvesting_period": "November - February",
+    "irrigation_method": "Drip irrigation or alternate furrow",
+    "common_diseases": "Bacterial blight, Alternaria leaf spot, Root rot",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.491Z",
+    "updated_at": "2026-10-03T17:25:24.491Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 2,
+  "fields": {
+    "crop_name": "Groundnut",
+    "scientific_name": "Arachis hypogaea",
+    "crop_category": "Oilseed",
+    "crop_description": "Crucial oilseed crop of Saurashtra region with high economic value.",
+    "growing_season": "Kharif",
+    "crop_duration_days": 110,
+    "suitable_soil": "Sandy Loam, Light Black soil, Red Loamy",
+    "suitable_ph_min": 6.0,
+    "suitable_ph_max": 7.5,
+    "temperature_min": 20.0,
+    "temperature_max": 30.0,
+    "water_requirement": "Medium",
+    "rainfall_requirement": "500-750 mm",
+    "fertilizer_requirement": "25:50:0 N:P2O5:K2O kg/ha + Gypsum 250 kg/ha",
+    "sowing_period": "June - July",
+    "harvesting_period": "October - November",
+    "irrigation_method": "Sprinkler or border check",
+    "common_diseases": "Tikka leaf spot, Rust, Collar rot",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.495Z",
+    "updated_at": "2026-10-03T17:25:24.495Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 3,
+  "fields": {
+    "crop_name": "Wheat",
+    "scientific_name": "Triticum aestivum",
+    "crop_category": "Cereal",
+    "crop_description": "Predominant winter cereal of North and Central Gujarat (Bhal region famed for Bhalia wheat).",
+    "growing_season": "Rabi",
+    "crop_duration_days": 120,
+    "suitable_soil": "Alluvial, Clay Loam, Black soil",
+    "suitable_ph_min": 6.0,
+    "suitable_ph_max": 7.5,
+    "temperature_min": 10.0,
+    "temperature_max": 25.0,
+    "water_requirement": "Medium",
+    "rainfall_requirement": "300-600 mm",
+    "fertilizer_requirement": "120:60:40 N:P2O5:K2O kg/ha",
+    "sowing_period": "November - December",
+    "harvesting_period": "March - April",
+    "irrigation_method": "Border strip / Sprinkler (5-6 irrigations)",
+    "common_diseases": "Brown rust, Yellow rust, Loose smut, Karnal bunt",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.499Z",
+    "updated_at": "2026-10-03T17:25:24.499Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 4,
+  "fields": {
+    "crop_name": "Paddy",
+    "scientific_name": "Oryza sativa",
+    "crop_category": "Cereal",
+    "crop_description": "Major staple kharif crop cultivated in South and Central Gujarat.",
+    "growing_season": "Kharif",
+    "crop_duration_days": 130,
+    "suitable_soil": "Clayey, Heavy Black, Alluvial soil",
+    "suitable_ph_min": 5.5,
+    "suitable_ph_max": 7.2,
+    "temperature_min": 20.0,
+    "temperature_max": 35.0,
+    "water_requirement": "High",
+    "rainfall_requirement": "1000-1500 mm",
+    "fertilizer_requirement": "100:50:50 N:P2O5:K2O kg/ha + Zinc Sulphate 25 kg/ha",
+    "sowing_period": "June (nursery), July (transplanting)",
+    "harvesting_period": "October - November",
+    "irrigation_method": "Submerged flooding / Alternate wetting and drying (AWD)",
+    "common_diseases": "Blast, Bacterial leaf blight, Brown spot, Sheath rot",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.504Z",
+    "updated_at": "2026-10-03T17:25:24.504Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 5,
+  "fields": {
+    "crop_name": "Sugarcane",
+    "scientific_name": "Saccharum officinarum",
+    "crop_category": "Cash Crop",
+    "crop_description": "Important perennial commercial crop in South Gujarat sugar belt.",
+    "growing_season": "Annual",
+    "crop_duration_days": 365,
+    "suitable_soil": "Deep Alluvial, Clay Loam, Black soil",
+    "suitable_ph_min": 6.5,
+    "suitable_ph_max": 8.0,
+    "temperature_min": 20.0,
+    "temperature_max": 38.0,
+    "water_requirement": "High",
+    "rainfall_requirement": "1200-1800 mm",
+    "fertilizer_requirement": "250:125:125 N:P2O5:K2O kg/ha",
+    "sowing_period": "October - November / February - March",
+    "harvesting_period": "November - March (12 months later)",
+    "irrigation_method": "Drip fertigation / Furrow irrigation",
+    "common_diseases": "Red rot, Smut, Wilt, Grassy shoot",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.508Z",
+    "updated_at": "2026-10-03T17:25:24.508Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 6,
+  "fields": {
+    "crop_name": "Cumin",
+    "scientific_name": "Cuminum cyminum",
+    "crop_category": "Spice",
+    "crop_description": "High value seed spice predominantly grown in North Gujarat and Saurashtra (Unjha APMC hub).",
+    "growing_season": "Rabi",
+    "crop_duration_days": 105,
+    "suitable_soil": "Sandy Loam, Well-drained Loam",
+    "suitable_ph_min": 6.5,
+    "suitable_ph_max": 7.8,
+    "temperature_min": 10.0,
+    "temperature_max": 26.0,
+    "water_requirement": "Low",
+    "rainfall_requirement": "200-350 mm",
+    "fertilizer_requirement": "30:15:0 N:P2O5:K2O kg/ha",
+    "sowing_period": "November",
+    "harvesting_period": "February - March",
+    "irrigation_method": "Light sprinkler or small furrow (avoid over-watering)",
+    "common_diseases": "Blight (Alternaria burnsii), Wilt (Fusarium), Powdery mildew",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.513Z",
+    "updated_at": "2026-10-03T17:25:24.513Z"
+  }
+},
+{
+  "model": "crops.crop",
+  "pk": 7,
+  "fields": {
+    "crop_name": "Castor",
+    "scientific_name": "Ricinus communis",
+    "crop_category": "Oilseed",
+    "crop_description": "Gujarat is the world leader in castor production, largely grown in North Gujarat and Saurashtra.",
+    "growing_season": "Kharif",
+    "crop_duration_days": 180,
+    "suitable_soil": "Sandy Loam, Medium Black, Alluvial",
+    "suitable_ph_min": 6.0,
+    "suitable_ph_max": 7.5,
+    "temperature_min": 20.0,
+    "temperature_max": 36.0,
+    "water_requirement": "Medium",
+    "rainfall_requirement": "500-800 mm",
+    "fertilizer_requirement": "75:50:0 N:P2O5:K2O kg/ha",
+    "sowing_period": "July - August",
+    "harvesting_period": "December - March (multiple pickings)",
+    "irrigation_method": "Drip or furrow",
+    "common_diseases": "Fusarium wilt, Root rot, Seedling blight",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.517Z",
+    "updated_at": "2026-10-03T17:25:24.518Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 1,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Valsad",
+    "taluka": "Pardi",
+    "crop": 4,
+    "crop_name": "Paddy",
+    "growing_season": "Kharif",
+    "crop_duration_days": 130,
+    "area_hectares": 12000.0,
+    "production_tonnes": 38400.0,
+    "yield_kg_per_hectare": 3200.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.608Z",
+    "updated_at": "2026-10-03T17:25:24.608Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 2,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "Sanand",
+    "crop": 3,
+    "crop_name": "Wheat",
+    "growing_season": "Rabi",
+    "crop_duration_days": 120,
+    "area_hectares": 25000.0,
+    "production_tonnes": 87500.0,
+    "yield_kg_per_hectare": 3500.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.615Z",
+    "updated_at": "2026-10-03T17:25:24.615Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 3,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "Bardoli",
+    "crop": 5,
+    "crop_name": "Sugarcane",
+    "growing_season": "Annual",
+    "crop_duration_days": 365,
+    "area_hectares": 18000.0,
+    "production_tonnes": 1350000.0,
+    "yield_kg_per_hectare": 75000.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.620Z",
+    "updated_at": "2026-10-03T17:25:24.620Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 4,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": "Gondal",
+    "crop": 2,
+    "crop_name": "Groundnut",
+    "growing_season": "Kharif",
+    "crop_duration_days": 110,
+    "area_hectares": 45000.0,
+    "production_tonnes": 99000.0,
+    "yield_kg_per_hectare": 2200.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.626Z",
+    "updated_at": "2026-10-03T17:25:24.626Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 5,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": "Jetpur",
+    "crop": 1,
+    "crop_name": "Cotton",
+    "growing_season": "Kharif",
+    "crop_duration_days": 160,
+    "area_hectares": 60000.0,
+    "production_tonnes": 132000.0,
+    "yield_kg_per_hectare": 2200.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.631Z",
+    "updated_at": "2026-10-03T17:25:24.631Z"
+  }
+},
+{
+  "model": "crops.croprecord",
+  "pk": 6,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Mehsana",
+    "taluka": "Unjha",
+    "crop": 6,
+    "crop_name": "Cumin",
+    "growing_season": "Rabi",
+    "crop_duration_days": 105,
+    "area_hectares": 15000.0,
+    "production_tonnes": 12000.0,
+    "yield_kg_per_hectare": 800.0,
+    "year": 2024,
+    "data_source": "State Agriculture Department",
+    "created_at": "2026-10-03T17:25:24.637Z",
+    "updated_at": "2026-10-03T17:25:24.637Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 1,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": null,
+    "village": null,
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 32.5,
+    "feels_like": 34.0,
+    "humidity": 45.0,
+    "rainfall": 0.0,
+    "wind_speed": 12.0,
+    "wind_direction": null,
+    "pressure": null,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2024-10-01T10:00:00Z",
+    "data_source": "Open-Meteo API",
+    "is_manual": false,
+    "created_at": "2026-10-03T17:25:24.642Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 2,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Valsad",
+    "taluka": null,
+    "village": null,
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "temperature": 29.0,
+    "feels_like": 32.0,
+    "humidity": 78.0,
+    "rainfall": 2.5,
+    "wind_speed": 15.0,
+    "wind_direction": null,
+    "pressure": null,
+    "weather_condition": "Light drizzle",
+    "recorded_at": "2024-10-01T10:00:00Z",
+    "data_source": "Open-Meteo API",
+    "is_manual": false,
+    "created_at": "2026-10-03T17:25:24.647Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 3,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": null,
+    "village": null,
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "temperature": 34.0,
+    "feels_like": 36.0,
+    "humidity": 40.0,
+    "rainfall": 0.0,
+    "wind_speed": 10.0,
+    "wind_direction": null,
+    "pressure": null,
+    "weather_condition": "Mainly clear",
+    "recorded_at": "2024-10-01T10:00:00Z",
+    "data_source": "Open-Meteo API",
+    "is_manual": false,
+    "created_at": "2026-10-03T17:25:24.652Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 4,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Unknown",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 33.4,
+    "feels_like": 34.0,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.4,
+    "wind_direction": 206.0,
+    "pressure": 1005.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-04T13:15:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-04T13:15:05.413Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 5,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 33.2,
+    "feels_like": 34.1,
+    "humidity": 33.0,
+    "rainfall": 0.0,
+    "wind_speed": 3.7,
+    "wind_direction": 191.0,
+    "pressure": 1006.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-04T13:45:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-04T13:47:38.664Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 6,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0374,
+    "longitude": 72.5381,
+    "temperature": 31.5,
+    "feels_like": 34.1,
+    "humidity": 45.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.3,
+    "wind_direction": 157.0,
+    "pressure": 1006.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-04T13:45:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-04T13:51:55.601Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 7,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 34.1,
+    "feels_like": 37.6,
+    "humidity": 37.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.6,
+    "wind_direction": 229.0,
+    "pressure": 1007.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-05T06:45:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-05T06:49:24.575Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 8,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 31.0,
+    "feels_like": 33.5,
+    "humidity": 49.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.2,
+    "wind_direction": 192.0,
+    "pressure": 1006.8,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-05T16:15:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-05T16:20:15.181Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 9,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.7,
+    "feels_like": 33.0,
+    "humidity": 50.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.4,
+    "wind_direction": 202.0,
+    "pressure": 1006.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-05T16:45:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-05T16:54:52.182Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 10,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 29.5,
+    "feels_like": 32.2,
+    "humidity": 54.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.1,
+    "wind_direction": 297.0,
+    "pressure": 1008.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T04:00:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T04:02:33.077Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 11,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.8,
+    "feels_like": 32.3,
+    "humidity": 44.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.2,
+    "wind_direction": 235.0,
+    "pressure": 1007.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T16:15:00Z",
+    "data_source": "Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T16:27:42.528Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 12,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.6,
+    "feels_like": 32.0,
+    "humidity": 44.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.3,
+    "wind_direction": 240.0,
+    "pressure": 1007.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T16:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T16:30:31.705Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 13,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.0,
+    "feels_like": 31.1,
+    "humidity": 44.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.1,
+    "wind_direction": 249.0,
+    "pressure": 1007.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:06:35.241Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 14,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "temperature": 27.0,
+    "feels_like": 28.4,
+    "humidity": 52.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.2,
+    "wind_direction": 304.0,
+    "pressure": 999.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:07:43.955Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 15,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Amreli",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.6032,
+    "longitude": 71.2221,
+    "temperature": 28.0,
+    "feels_like": 31.4,
+    "humidity": 61.0,
+    "rainfall": 0.0,
+    "wind_speed": 1.7,
+    "wind_direction": 347.0,
+    "pressure": 999.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:07:49.374Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 16,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "temperature": 28.1,
+    "feels_like": 28.6,
+    "humidity": 43.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.6,
+    "wind_direction": 68.0,
+    "pressure": 1004.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:09:10.191Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 17,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 30.1,
+    "feels_like": 32.4,
+    "humidity": 47.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.6,
+    "wind_direction": 102.0,
+    "pressure": 1009.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:09:23.473Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 18,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Gandhinagar",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.2156,
+    "longitude": 72.6369,
+    "temperature": 27.0,
+    "feels_like": 27.6,
+    "humidity": 50.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.2,
+    "wind_direction": 244.0,
+    "pressure": 1004.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:10:30.559Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 19,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Bhavnagar",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "temperature": 29.1,
+    "feels_like": 33.5,
+    "humidity": 70.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.5,
+    "wind_direction": 312.0,
+    "pressure": 1010.8,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-10T17:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-10T17:11:17.929Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 20,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 36.4,
+    "feels_like": 36.0,
+    "humidity": 19.0,
+    "rainfall": 0.0,
+    "wind_speed": 3.8,
+    "wind_direction": 107.0,
+    "pressure": 1005.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-10-26T09:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-10-26T09:15:44.919Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 21,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 26.0,
+    "feels_like": 25.4,
+    "humidity": 36.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.2,
+    "wind_direction": 72.0,
+    "pressure": 1011.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T05:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T05:33:11.459Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 22,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 26.7,
+    "feels_like": 26.1,
+    "humidity": 37.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.2,
+    "wind_direction": 88.0,
+    "pressure": 1013.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T05:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T05:35:30.478Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 23,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 28.2,
+    "feels_like": 28.0,
+    "humidity": 33.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.9,
+    "wind_direction": 85.0,
+    "pressure": 1015.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T05:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T05:36:20.049Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 24,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 28.8,
+    "feels_like": 28.7,
+    "humidity": 31.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.3,
+    "wind_direction": 90.0,
+    "pressure": 1014.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T05:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T05:52:11.520Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 25,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 29.3,
+    "feels_like": 29.3,
+    "humidity": 30.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.6,
+    "wind_direction": 96.0,
+    "pressure": 1014.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T06:07:15.892Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 26,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 27.7,
+    "feels_like": 27.5,
+    "humidity": 35.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.7,
+    "wind_direction": 95.0,
+    "pressure": 1012.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T06:13:46.142Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 27,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 28.1,
+    "feels_like": 28.1,
+    "humidity": 33.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.8,
+    "wind_direction": 98.0,
+    "pressure": 1012.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T06:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T06:19:24.487Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 28,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Valsad",
+    "taluka": "",
+    "village": "",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "temperature": 29.2,
+    "feels_like": 29.9,
+    "humidity": 30.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.7,
+    "wind_direction": 222.0,
+    "pressure": 1014.1,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T06:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T06:27:15.410Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 29,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Valsad",
+    "taluka": "",
+    "village": "",
+    "latitude": 20.6105,
+    "longitude": 72.9258,
+    "temperature": 29.8,
+    "feels_like": 30.2,
+    "humidity": 28.0,
+    "rainfall": 0.0,
+    "wind_speed": 4.3,
+    "wind_direction": 242.0,
+    "pressure": 1013.5,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T06:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T06:56:57.611Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 30,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 29.5,
+    "feels_like": 29.3,
+    "humidity": 26.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.4,
+    "wind_direction": 63.0,
+    "pressure": 1008.5,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T08:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T08:35:59.630Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 31,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 29.0,
+    "feels_like": 27.6,
+    "humidity": 27.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.6,
+    "wind_direction": 25.0,
+    "pressure": 1008.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T11:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T11:50:50.105Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 32,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 28.4,
+    "feels_like": 28.0,
+    "humidity": 37.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.9,
+    "wind_direction": 303.0,
+    "pressure": 1012.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T11:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T11:50:53.001Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 33,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 24.9,
+    "feels_like": 23.5,
+    "humidity": 35.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.4,
+    "wind_direction": 27.0,
+    "pressure": 1010.8,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T16:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T16:23:39.359Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 34,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 23.0,
+    "feels_like": 22.9,
+    "humidity": 55.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.1,
+    "wind_direction": 359.0,
+    "pressure": 1014.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-21T16:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-21T16:23:43.977Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 35,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 28.1,
+    "feels_like": 29.7,
+    "humidity": 46.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.4,
+    "wind_direction": 82.0,
+    "pressure": 1014.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-22T05:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T05:40:32.733Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 36,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Vadodara",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "temperature": 28.6,
+    "feels_like": 30.3,
+    "humidity": 45.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.0,
+    "wind_direction": 88.0,
+    "pressure": 1014.1,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-22T05:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T05:47:27.802Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 37,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 25.2,
+    "feels_like": 24.7,
+    "humidity": 44.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.3,
+    "wind_direction": 68.0,
+    "pressure": 1011.1,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-22T17:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T17:38:40.630Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 38,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 24.7,
+    "feels_like": 23.6,
+    "humidity": 43.0,
+    "rainfall": 0.0,
+    "wind_speed": 10.2,
+    "wind_direction": 14.0,
+    "pressure": 1015.1,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-22T17:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T17:38:48.590Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 39,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 24.0,
+    "feels_like": 23.4,
+    "humidity": 46.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.6,
+    "wind_direction": 25.0,
+    "pressure": 1010.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-22T19:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T19:36:38.622Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 40,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 24.8,
+    "feels_like": 24.0,
+    "humidity": 46.0,
+    "rainfall": 0.0,
+    "wind_speed": 10.5,
+    "wind_direction": 24.0,
+    "pressure": 1014.6,
+    "weather_condition": "Partly cloudy",
+    "recorded_at": "2026-11-22T19:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-22T19:36:38.935Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 41,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.0,
+    "feels_like": 29.3,
+    "humidity": 25.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.6,
+    "wind_direction": 83.0,
+    "pressure": 1012.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-24T06:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-24T06:54:23.856Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 42,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 32.6,
+    "feels_like": 33.3,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.2,
+    "wind_direction": 78.0,
+    "pressure": 1015.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-24T06:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-24T06:54:23.957Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 43,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Surat",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.1652,
+    "longitude": 72.7799,
+    "temperature": 33.3,
+    "feels_like": 33.9,
+    "humidity": 29.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.3,
+    "wind_direction": 72.0,
+    "pressure": 1014.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-24T07:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-24T07:41:09.459Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 44,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "temperature": 31.7,
+    "feels_like": 31.8,
+    "humidity": 23.0,
+    "rainfall": 0.0,
+    "wind_speed": 4.2,
+    "wind_direction": 54.0,
+    "pressure": 1006.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T07:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T07:06:48.052Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 45,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Junagadh",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.5222,
+    "longitude": 70.4579,
+    "temperature": 31.7,
+    "feels_like": 29.4,
+    "humidity": 23.0,
+    "rainfall": 0.0,
+    "wind_speed": 11.0,
+    "wind_direction": 355.0,
+    "pressure": 1004.0,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T11:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T11:10:34.125Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 46,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0371,
+    "longitude": 72.5379,
+    "temperature": 30.6,
+    "feels_like": 29.6,
+    "humidity": 26.0,
+    "rainfall": 0.0,
+    "wind_speed": 4.8,
+    "wind_direction": 349.0,
+    "pressure": 1008.5,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T11:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T11:10:35.389Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 47,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0371,
+    "longitude": 72.5379,
+    "temperature": 30.3,
+    "feels_like": 29.4,
+    "humidity": 27.0,
+    "rainfall": 0.0,
+    "wind_speed": 4.6,
+    "wind_direction": 351.0,
+    "pressure": 1008.5,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T11:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T11:20:30.199Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 48,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Banaskantha",
+    "taluka": "",
+    "village": "",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "temperature": 29.4,
+    "feels_like": 27.9,
+    "humidity": 22.0,
+    "rainfall": 0.0,
+    "wind_speed": 2.0,
+    "wind_direction": 275.0,
+    "pressure": 989.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T11:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T11:25:30.196Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 49,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Banaskantha",
+    "taluka": "",
+    "village": "",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "temperature": 28.9,
+    "feels_like": 27.7,
+    "humidity": 24.0,
+    "rainfall": 0.0,
+    "wind_speed": 1.8,
+    "wind_direction": 281.0,
+    "pressure": 989.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-25T11:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-25T11:41:31.535Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 50,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 27.2,
+    "feels_like": 26.5,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.8,
+    "wind_direction": 68.0,
+    "pressure": 1011.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-26T05:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-26T05:41:37.909Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 51,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.5,
+    "feels_like": 30.6,
+    "humidity": 27.0,
+    "rainfall": 0.0,
+    "wind_speed": 4.1,
+    "wind_direction": 61.0,
+    "pressure": 1009.3,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-26T07:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-26T07:31:50.012Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 52,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 31.7,
+    "feels_like": 30.5,
+    "humidity": 28.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.6,
+    "wind_direction": 64.0,
+    "pressure": 1009.0,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-28T10:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-28T10:33:43.501Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 53,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0379,
+    "longitude": 72.5385,
+    "temperature": 31.5,
+    "feels_like": 30.4,
+    "humidity": 28.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.7,
+    "wind_direction": 62.0,
+    "pressure": 1009.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-28T10:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-28T10:33:43.585Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 54,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 28.4,
+    "feels_like": 27.0,
+    "humidity": 31.0,
+    "rainfall": 0.0,
+    "wind_speed": 12.0,
+    "wind_direction": 73.0,
+    "pressure": 1013.0,
+    "weather_condition": "Partly cloudy",
+    "recorded_at": "2026-11-29T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-29T06:13:33.561Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 55,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0372,
+    "longitude": 72.538,
+    "temperature": 29.4,
+    "feels_like": 28.3,
+    "humidity": 30.0,
+    "rainfall": 0.0,
+    "wind_speed": 12.3,
+    "wind_direction": 79.0,
+    "pressure": 1012.2,
+    "weather_condition": "Partly cloudy",
+    "recorded_at": "2026-11-29T06:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-29T06:50:26.552Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 56,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0376,
+    "longitude": 72.5382,
+    "temperature": 30.5,
+    "feels_like": 29.5,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 10.0,
+    "wind_direction": 54.0,
+    "pressure": 1009.7,
+    "weather_condition": "Overcast",
+    "recorded_at": "2026-11-29T11:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-29T11:42:56.403Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 57,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 30.7,
+    "feels_like": 29.6,
+    "humidity": 31.0,
+    "rainfall": 0.0,
+    "wind_speed": 10.2,
+    "wind_direction": 54.0,
+    "pressure": 1009.4,
+    "weather_condition": "Overcast",
+    "recorded_at": "2026-11-29T11:30:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-29T11:42:56.404Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 58,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0376,
+    "longitude": 72.5382,
+    "temperature": 30.2,
+    "feels_like": 29.3,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.8,
+    "wind_direction": 52.0,
+    "pressure": 1009.7,
+    "weather_condition": "Partly cloudy",
+    "recorded_at": "2026-11-29T11:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-29T11:53:04.815Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 59,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 28.0,
+    "feels_like": 26.8,
+    "humidity": 32.0,
+    "rainfall": 0.0,
+    "wind_speed": 11.2,
+    "wind_direction": 75.0,
+    "pressure": 1012.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-30T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-30T06:03:33.999Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 60,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.033,
+    "longitude": 72.5448,
+    "temperature": 28.0,
+    "feels_like": 26.7,
+    "humidity": 33.0,
+    "rainfall": 0.0,
+    "wind_speed": 12.2,
+    "wind_direction": 77.0,
+    "pressure": 1012.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-30T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-30T06:10:25.122Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 61,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.033,
+    "longitude": 72.5448,
+    "temperature": 30.4,
+    "feels_like": 30.1,
+    "humidity": 30.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.9,
+    "wind_direction": 69.0,
+    "pressure": 1010.4,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-30T08:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-30T08:06:01.415Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 62,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Bhavnagar",
+    "taluka": "",
+    "village": "",
+    "latitude": 21.7645,
+    "longitude": 72.1519,
+    "temperature": 29.1,
+    "feels_like": 30.4,
+    "humidity": 45.0,
+    "rainfall": 0.0,
+    "wind_speed": 9.4,
+    "wind_direction": 60.0,
+    "pressure": 1013.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-11-30T08:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-11-30T08:08:20.765Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 63,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0396,
+    "longitude": 72.5381,
+    "temperature": 29.7,
+    "feels_like": 29.9,
+    "humidity": 39.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.4,
+    "wind_direction": 298.0,
+    "pressure": 1006.0,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-08T12:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-08T12:00:20.044Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 64,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0405,
+    "longitude": 72.538,
+    "temperature": 20.9,
+    "feels_like": 21.8,
+    "humidity": 70.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.9,
+    "wind_direction": 301.0,
+    "pressure": 1010.1,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T03:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T03:22:29.209Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 65,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 21.5,
+    "feels_like": 22.3,
+    "humidity": 66.0,
+    "rainfall": 0.0,
+    "wind_speed": 5.0,
+    "wind_direction": 296.0,
+    "pressure": 1009.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T03:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T03:22:32.868Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 66,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Banaskantha",
+    "taluka": "",
+    "village": "",
+    "latitude": 24.1724,
+    "longitude": 72.4346,
+    "temperature": 25.8,
+    "feels_like": 27.5,
+    "humidity": 59.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.7,
+    "wind_direction": 287.0,
+    "pressure": 989.9,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T06:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T06:09:08.383Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 67,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0383,
+    "longitude": 72.5369,
+    "temperature": 27.3,
+    "feels_like": 29.2,
+    "humidity": 52.0,
+    "rainfall": 0.0,
+    "wind_speed": 6.3,
+    "wind_direction": 297.0,
+    "pressure": 1009.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T06:15:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T06:23:04.979Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 68,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0383,
+    "longitude": 72.5369,
+    "temperature": 26.6,
+    "feels_like": 27.7,
+    "humidity": 55.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.8,
+    "wind_direction": 290.0,
+    "pressure": 1007.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T13:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T13:08:31.991Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 69,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 27.4,
+    "feels_like": 28.5,
+    "humidity": 51.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.0,
+    "wind_direction": 293.0,
+    "pressure": 1006.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T13:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T13:08:32.742Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 70,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Rajkot",
+    "taluka": "",
+    "village": "",
+    "latitude": 22.3039,
+    "longitude": 70.8022,
+    "temperature": 26.1,
+    "feels_like": 28.2,
+    "humidity": 57.0,
+    "rainfall": 0.0,
+    "wind_speed": 1.9,
+    "wind_direction": 326.0,
+    "pressure": 998.6,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-11T13:00:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-11T13:10:10.579Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 71,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Ahmedabad",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "temperature": 26.0,
+    "feels_like": 26.0,
+    "humidity": 44.0,
+    "rainfall": 0.0,
+    "wind_speed": 7.2,
+    "wind_direction": 32.0,
+    "pressure": 1009.2,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-13T05:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-13T05:49:00.713Z"
+  }
+},
+{
+  "model": "weather.weatherrecord",
+  "pk": 72,
+  "fields": {
+    "state": "Gujarat",
+    "district": "Mehsana",
+    "taluka": "",
+    "village": "",
+    "latitude": 23.588,
+    "longitude": 72.3693,
+    "temperature": 26.4,
+    "feels_like": 26.2,
+    "humidity": 42.0,
+    "rainfall": 0.0,
+    "wind_speed": 8.5,
+    "wind_direction": 42.0,
+    "pressure": 1005.7,
+    "weather_condition": "Clear sky",
+    "recorded_at": "2026-12-13T05:45:00Z",
+    "data_source": "OpenWeather / Open-Meteo Live API",
+    "is_manual": false,
+    "created_at": "2026-12-13T05:49:32.905Z"
+  }
+},
+{
+  "model": "fertilizers.fertilizer",
+  "pk": 1,
+  "fields": {
+    "fertilizer_name": "Urea (46% N)",
+    "fertilizer_type": "Chemical",
+    "nitrogen_percentage": 46.0,
+    "phosphorus_percentage": 0.0,
+    "potassium_percentage": 0.0,
+    "sulphur_percentage": 0.0,
+    "recommended_crops": "All crops (Wheat, Paddy, Cotton, Sugarcane, Maize)",
+    "application_method": "Top dressing / Split broadcasting",
+    "dosage_per_hectare": "100-250 kg/ha in 2-3 split doses",
+    "application_timing": "Vegetative growth and tillering stage",
+    "precautions": "Avoid application during rain or standing water; incorporate into moist soil.",
+    "description": "High-analysis nitrogenous synthetic fertilizer supplying vital N for vegetative vigour and chlorophyll synthesis.",
+    "created_at": "2026-10-03T17:25:24.522Z",
+    "updated_at": "2026-10-03T17:25:24.522Z"
+  }
+},
+{
+  "model": "fertilizers.fertilizer",
+  "pk": 2,
+  "fields": {
+    "fertilizer_name": "Di-Ammonium Phosphate (DAP 18:46:0)",
+    "fertilizer_type": "Chemical",
+    "nitrogen_percentage": 18.0,
+    "phosphorus_percentage": 46.0,
+    "potassium_percentage": 0.0,
+    "sulphur_percentage": 0.0,
+    "recommended_crops": "Cereals, Pulses, Oilseeds, Cotton, Groundnut",
+    "application_method": "Basal placement in root zone at sowing",
+    "dosage_per_hectare": "100-150 kg/ha",
+    "application_timing": "At the time of sowing / planting",
+    "precautions": "Do not mix with zinc sulphate or alkaline materials.",
+    "description": "Widely used phosphatic fertilizer containing 18% Ammoniacal Nitrogen and 46% available P2O5.",
+    "created_at": "2026-10-03T17:25:24.528Z",
+    "updated_at": "2026-10-03T17:25:24.528Z"
+  }
+},
+{
+  "model": "fertilizers.fertilizer",
+  "pk": 3,
+  "fields": {
+    "fertilizer_name": "Muriate of Potash (MOP 0:0:60)",
+    "fertilizer_type": "Chemical",
+    "nitrogen_percentage": 0.0,
+    "phosphorus_percentage": 0.0,
+    "potassium_percentage": 60.0,
+    "sulphur_percentage": 0.0,
+    "recommended_crops": "Sugarcane, Cotton, Wheat, Paddy, Potato, Fruit trees",
+    "application_method": "Basal application or split with nitrogen",
+    "dosage_per_hectare": "50-100 kg/ha",
+    "application_timing": "Basal at sowing and at panicle / boll formation",
+    "precautions": "Not recommended for chlorine-sensitive crops like tobacco and grapes.",
+    "description": "Primary potassium source (KCl) enhancing disease resistance, stem strength, drought tolerance, and grain luster.",
+    "created_at": "2026-10-03T17:25:24.533Z",
+    "updated_at": "2026-10-03T17:25:24.533Z"
+  }
+},
+{
+  "model": "fertilizers.fertilizer",
+  "pk": 4,
+  "fields": {
+    "fertilizer_name": "Single Super Phosphate (SSP 0:16:0:11S)",
+    "fertilizer_type": "Chemical",
+    "nitrogen_percentage": 0.0,
+    "phosphorus_percentage": 16.0,
+    "potassium_percentage": 0.0,
+    "sulphur_percentage": 11.0,
+    "recommended_crops": "Oilseeds (Groundnut, Mustard, Castor, Soybean) and Pulses",
+    "application_method": "Basal application below seed depth",
+    "dosage_per_hectare": "150-250 kg/ha",
+    "application_timing": "At sowing time",
+    "precautions": "Incorporate well into soil to prevent phosphorus fixation.",
+    "description": "Rich source of 16% P2O5 and 11% essential Sulphur, crucial for oil content in oilseeds and nodulation in legumes.",
+    "created_at": "2026-10-03T17:25:24.538Z",
+    "updated_at": "2026-10-03T17:25:24.538Z"
+  }
+},
+{
+  "model": "fertilizers.fertilizer",
+  "pk": 5,
+  "fields": {
+    "fertilizer_name": "Vermicompost (Organic)",
+    "fertilizer_type": "Organic",
+    "nitrogen_percentage": 1.5,
+    "phosphorus_percentage": 1.0,
+    "potassium_percentage": 1.2,
+    "sulphur_percentage": 0.5,
+    "recommended_crops": "All crops, Horticulture, Vegetables, Spices, Floriculture",
+    "application_method": "Soil incorporation during field preparation",
+    "dosage_per_hectare": "2.5 - 5.0 tonnes/ha",
+    "application_timing": "Pre-sowing tillage or furrow application",
+    "precautions": "Store in shade and maintain adequate moisture.",
+    "description": "Earthworm-processed nutrient-rich organic manure loaded with beneficial microflora and plant growth hormones.",
+    "created_at": "2026-10-03T17:25:24.542Z",
+    "updated_at": "2026-10-03T17:25:24.542Z"
+  }
+},
+{
+  "model": "plant_health.plantdisease",
+  "pk": 1,
+  "fields": {
+    "crop": 1,
+    "crop_name": "Cotton",
+    "disease_name": "Bacterial Blight (Angular Leaf Spot)",
+    "disease_category": "Bacterial",
+    "symptoms": "Angular water-soaked spots on leaves bounded by veins; black lesions on petioles and bolls (black arm symptom).",
+    "causes": "Xanthomonas citri pv. malvacearum; favored by high humidity (85%+) and warm temperatures (30-35°C).",
+    "prevention": "Acid delinting of seeds; sow resistant hybrids; maintain field sanitation.",
+    "treatment": "Spray Copper Oxychloride 50 WP (2.5 g/L) + Streptocycline (100 mg/L) at first symptom appearance.",
+    "affected_plant_parts": "Leaves, Stems, Bolls",
+    "severity": "High",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.550Z",
+    "updated_at": "2026-10-03T17:25:24.550Z"
+  }
+},
+{
+  "model": "plant_health.plantdisease",
+  "pk": 2,
+  "fields": {
+    "crop": 3,
+    "crop_name": "Wheat",
+    "disease_name": "Brown / Leaf Rust",
+    "disease_category": "Fungal",
+    "symptoms": "Small, round orange-brown pustules scattered randomly on leaf blades.",
+    "causes": "Puccinia triticina; airborne urediniospores favored by mild temperatures (15-25°C) and dew.",
+    "prevention": "Sow rust-resistant varieties (GW-322, GW-496); timely sowing before late November.",
+    "treatment": "Foliar spray of Propiconazole 25 EC (1 ml/L) or Tebuconazole 250 EC at first appearance of pustules.",
+    "affected_plant_parts": "Leaves, Sheaths",
+    "severity": "Critical",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.555Z",
+    "updated_at": "2026-10-03T17:25:24.555Z"
+  }
+},
+{
+  "model": "plant_health.plantdisease",
+  "pk": 3,
+  "fields": {
+    "crop": 4,
+    "crop_name": "Paddy",
+    "disease_name": "Rice Blast",
+    "disease_category": "Fungal",
+    "symptoms": "Spindle-shaped spots with grey centers and brown margins on leaves; rotting of neck node (neck blast).",
+    "causes": "Magnaporthe oryzae (Pyricularia oryzae); promoted by excessive nitrogen and cloudy damp weather.",
+    "prevention": "Avoid excessive nitrogen application; seed treatment with Tricyclazole 75 WP (2 g/kg).",
+    "treatment": "Spray Tricyclazole 75 WP (0.6 g/L) or Isoprothiolane 40 EC (1.5 ml/L) at boot leaf to heading stage.",
+    "affected_plant_parts": "Leaves, Panicle neck, Nodes",
+    "severity": "Critical",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.560Z",
+    "updated_at": "2026-10-03T17:25:24.560Z"
+  }
+},
+{
+  "model": "plant_health.pest",
+  "pk": 1,
+  "fields": {
+    "pest_name": "Pink Bollworm",
+    "scientific_name": "Pectinophora gossypiella",
+    "affected_crops": "Cotton",
+    "symptoms": "Rosetted flowers, premature boll opening, stained lint, holes in developing bolls plugged with excreta.",
+    "damage_description": "Larvae bore into flower buds and bolls, devouring seeds and degrading fiber quality.",
+    "prevention": "Install pheromone traps (5-8 traps/ha); destroy crop residues after final picking.",
+    "management_method": "Release Trichogramma egg parasitoids; spray Emamectin Benzoate 5 SG (0.4 g/L) or Chlorantraniliprole 18.5 SC (0.3 ml/L).",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.567Z",
+    "updated_at": "2026-10-03T17:25:24.567Z"
+  }
+},
+{
+  "model": "plant_health.pest",
+  "pk": 2,
+  "fields": {
+    "pest_name": "Whitefly",
+    "scientific_name": "Bemisia tabaci",
+    "affected_crops": "Cotton, Groundnut, Tomato, Brinjal, Soybean",
+    "symptoms": "Yellowing and curling of leaves, honeydew secretion leading to black sooty mold growth.",
+    "damage_description": "Nymphs and adults suck phloem sap, transmitting devastating viral diseases like Cotton Leaf Curl Virus (CLCuV).",
+    "prevention": "Install yellow sticky traps (15-20 traps/ha); avoid excessive urea fertilization.",
+    "management_method": "Spray Neem oil 1500 ppm (5 ml/L) or Diafenthiuron 50 WP (1.2 g/L) or Pyriproxyfen 10 EC (1.5 ml/L).",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.572Z",
+    "updated_at": "2026-10-03T17:25:24.572Z"
+  }
+},
+{
+  "model": "plant_health.pest",
+  "pk": 3,
+  "fields": {
+    "pest_name": "Stem Borer (Yellow Stem Borer)",
+    "scientific_name": "Scirpophaga incertulas",
+    "affected_crops": "Paddy, Maize, Sugarcane",
+    "symptoms": "'Dead heart' in vegetative stage and 'White ear head' with empty chaffy grains at panicle emergence.",
+    "damage_description": "Caterpillars bore into central leaf whorl and stem, severing the vascular bundle.",
+    "prevention": "Clip seedling tips before transplanting to destroy egg masses; install pheromone traps.",
+    "management_method": "Apply Cartap Hydrochloride 4G (18-20 kg/ha) or spray Chlorantraniliprole 0.4% G.",
+    "image": "",
+    "created_at": "2026-10-03T17:25:24.576Z",
+    "updated_at": "2026-10-03T17:25:24.576Z"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2026-09-30T17:58:08.169Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "soil",
+      "district"
+    ],
+    "object_id": "1",
+    "object_repr": "valsad, gujarat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2026-09-30T17:58:22.712Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "soil",
+      "district"
+    ],
+    "object_id": "2",
+    "object_repr": "ahemdabad, gujarat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2026-09-30T17:58:30.647Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "soil",
+      "district"
+    ],
+    "object_id": "3",
+    "object_repr": "rajkot, gujarat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2026-09-30T17:58:42.417Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "soil",
+      "district"
+    ],
+    "object_id": "4",
+    "object_repr": "surat, gujarat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2026-09-30T17:59:04.917Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "soil",
+      "district"
+    ],
+    "object_id": "5",
+    "object_repr": "vadodara, gujarat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2026-09-30T18:05:45.034Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "crops",
+      "cropdata"
+    ],
+    "object_id": "1",
+    "object_repr": "paddy - vasad",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2026-09-30T18:06:15.644Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "crops",
+      "cropdata"
+    ],
+    "object_id": "2",
+    "object_repr": "wheat - ahemdabad",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2026-09-30T18:06:52.590Z",
+    "user": [
+      "jilu"
+    ],
+    "content_type": [
+      "crops",
+      "cropdata"
+    ],
+    "object_id": "3",
+    "object_repr": "sugarcane - surat",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+}
+]
