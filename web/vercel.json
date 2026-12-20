@@ -1,5 +1,6 @@
 {
   "installCommand": "rm -f package-lock.json && npm install --force",
+  "outputDirectory": "build",
   "rewrites": [
     { "source": "/(.*)", "destination": "/index.html" }
   ]
