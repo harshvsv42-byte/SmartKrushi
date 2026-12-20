@@ -170,6 +170,23 @@ const CROP_MAP = {
   mango: { gu: 'કેરી', hi: 'आम', en: 'Mango' },
   banana: { gu: 'કેળા', hi: 'केला', en: 'Banana' },
   tomato: { gu: 'ટામેટા', hi: 'टमाटर', en: 'Tomato' },
+  pomegranate: { gu: 'દાડમ', hi: 'अनार', en: 'Pomegranate' },
+  papaya: { gu: 'પપૈયા', hi: 'पपीता', en: 'Papaya' },
+  okra: { gu: 'ભીંડા', hi: 'भिंडी', en: 'Okra' },
+  bhindi: { gu: 'ભીંડા', hi: 'भिंडी', en: 'Bhindi' },
+  sapota: { gu: 'ચીકુ', hi: 'चीकू', en: 'Sapota' },
+  chikoo: { gu: 'ચીકુ', hi: 'चीकू', en: 'Chikoo' },
+  guava: { gu: 'જામફળ', hi: 'अमरूद', en: 'Guava' },
+  watermelon: { gu: 'તરબૂચ', hi: 'तरबूज', en: 'Watermelon' },
+  lemon: { gu: 'લીંબુ', hi: 'नींबू', en: 'Lemon' },
+  brinjal: { gu: 'રીંગણ', hi: 'बैंगन', en: 'Brinjal' },
+  cabbage: { gu: 'કોબીજ', hi: 'पत्ता गोभी', en: 'Cabbage' },
+  cauliflower: { gu: 'ફ્લાવર', hi: 'फूल गोभी', en: 'Cauliflower' },
+  turmeric: { gu: 'હળદર', hi: 'हल्दी', en: 'Turmeric' },
+  coriander: { gu: 'ધાણા', hi: 'धनिया', en: 'Coriander' },
+  maize: { gu: 'મકાઈ', hi: 'मक्का', en: 'Maize' },
+  soybean: { gu: 'સોયાબીન', hi: 'सोयाबीन', en: 'Soybean' },
+  'black gram': { gu: 'અડદ', hi: 'उड़द', en: 'Black Gram' },
 };
 
 const SEASON_MAP = {
@@ -179,6 +196,8 @@ const SEASON_MAP = {
   summer: { gu: 'ઉનાળુ', hi: 'गर्मी', en: 'Summer' },
   winter: { gu: 'શિયાળુ', hi: 'सर्दी', en: 'Winter' },
   monsoon: { gu: 'ચોમાસુ', hi: 'मानसून', en: 'Monsoon' },
+  perennial: { gu: 'બારમાસી (Perennial)', hi: 'बारहमासी', en: 'Perennial' },
+  annual: { gu: 'વાર્ષિક (Annual)', hi: 'वार्षिक', en: 'Annual' },
 };
 
 const CALENDAR_MONTH_RANGES = {
