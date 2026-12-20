@@ -186,7 +186,11 @@ const CropDetailPage = () => {
               <span>પાક પરિચય (Crop Overview)</span>
             </h3>
             <p className="text-[12px] text-gray-600 leading-relaxed">
-              {crop.crop_description}
+              {lang === 'gu' && /^[\x00-\x7F\s]+$/.test(crop.crop_description)
+                ? `${translateCropName(crop.crop_name, 'gu')} એ ગુજરાતનો મહત્વનો ${crop.crop_category || ''} પાક છે. તે ${translateSeason(crop.growing_season, 'gu')} ઋતુમાં અંદાજે ${crop.crop_duration_days || 120} દિવસમાં તૈયાર થાય છે અને ${translateSuitableSoil(crop.suitable_soil || 'Loamy', 'gu')} જમીનમાં સારું ઉત્પાદન આપે છે.`
+                : lang === 'hi' && /^[\x00-\x7F\s]+$/.test(crop.crop_description)
+                ? `${translateCropName(crop.crop_name, 'hi')} गुजरात की प्रमुख फसल है। यह ${translateSeason(crop.growing_season, 'hi')} मौसम में लगभग ${crop.crop_duration_days || 120} दिनों में तैयार होती है।`
+                : crop.crop_description}
             </p>
           </div>
         )}
@@ -307,7 +311,13 @@ const CropDetailPage = () => {
             {crop.display_climate && (
               <div className="p-2.5 bg-gray-50 rounded-xl border border-gray-100">
                 <span className="text-gray-500 font-medium block">આબોહવા:</span>
-                <span className="font-semibold text-gray-800 mt-0.5 block">{crop.display_climate}</span>
+                <span className="font-semibold text-gray-800 mt-0.5 block">
+                  {lang === 'gu' && /^[\x00-\x7F\s]+$/.test(crop.display_climate)
+                    ? `ગુજરાતમાં ${translateSeason(crop.growing_season, 'gu')} માટે અનુકૂળ`
+                    : lang === 'hi' && /^[\x00-\x7F\s]+$/.test(crop.display_climate)
+                    ? `गुजरात में ${translateSeason(crop.growing_season, 'hi')} के लिए उपयुक्त`
+                    : crop.display_climate}
+                </span>
               </div>
             )}
           </div>
