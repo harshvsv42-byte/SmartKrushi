@@ -154,13 +154,18 @@ class SoilRecordViewSet(viewsets.ModelViewSet):
             estimated_moisture = 28.0
             fertility_level = "Moderate"
 
-        # Suitable crops from Crop database
+        # Suitable crops from Crop database (match pH + soil type keywords)
+        from django.db.models import Q
         suitable_crops_qs = Crop.objects.filter(
             suitable_ph_min__lte=ph + 0.5,
             suitable_ph_max__gte=ph - 0.5
         )
         if soil_record.soil_type:
-            soil_crop_matches = suitable_crops_qs.filter(suitable_soil__icontains=soil_record.soil_type)
+            keywords = [w for w in soil_record.soil_type.replace('&', ' ').split() if w.lower() not in ('soil', 'medium', 'deep', 'light', 'arid', 'saline')]
+            q_obj = Q(suitable_soil__icontains=soil_record.soil_type)
+            for kw in keywords:
+                q_obj |= Q(suitable_soil__icontains=kw)
+            soil_crop_matches = suitable_crops_qs.filter(q_obj)
             if soil_crop_matches.exists():
                 suitable_crops_qs = soil_crop_matches
 
