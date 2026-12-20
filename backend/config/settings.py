@@ -127,6 +127,9 @@ if DB_ENGINE == 'django.db.backends.mysql':
     db_options = {}
     if os.getenv('DB_SSL', '').lower() == 'true' or 'tidbcloud.com' in db_host:
         db_options['ssl'] = {'ca': certifi.where()}
+        # TiDB Cloud reports MySQL 8.0.11; allow Django 6.x to connect cleanly
+        from django.db.backends.mysql.features import DatabaseFeatures
+        DatabaseFeatures.minimum_database_version = (8, 0)
     DATABASES = {
         'default': {
             'ENGINE': DB_ENGINE,
