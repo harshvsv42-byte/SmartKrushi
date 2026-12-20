@@ -8,7 +8,7 @@ import { useAuth } from '../../context/AuthContext';
 import { useApp } from '../../context/AppContext';
 import { locationApi } from '../../api/services';
 import { getProfileImageUrl } from '../../utils/imageUrl';
-import { formatLocalizedDate, translateLocation } from '../../utils/translateData';
+import { formatLocalizedDate, translateLocation, transliterateText } from '../../utils/translateData';
 
 const MobileHeader = ({
   selectedDistrict,
@@ -99,8 +99,25 @@ const MobileHeader = ({
         
         {/* Left Side: Greeting, Date, Location */}
         <div>
-          <h1 className="text-[22px] font-extrabold text-white tracking-tight leading-tight">
-            {t('home.greeting', 'નમસ્તે, સુપ્રભાત')}
+          <h1 className="text-[21px] sm:text-[22px] font-extrabold text-white tracking-tight leading-tight">
+            {(() => {
+              const hour = new Date().getHours();
+              const lang = i18n.language || 'gu';
+              const rawName = user?.full_name || user?.username || '';
+              const displayName = rawName ? transliterateText(rawName, lang) : '';
+              const namePart = displayName ? ` ${displayName}` : '';
+
+              if (lang === 'en') {
+                const timeGreet = hour < 12 ? 'Good Morning' : hour < 17 ? 'Good Afternoon' : 'Good Evening';
+                return `Hello${namePart}, ${timeGreet}`;
+              }
+              if (lang === 'hi') {
+                const timeGreet = hour < 12 ? 'सुप्रभात' : hour < 17 ? 'शुभ दोपहर' : 'शुभ संध्या';
+                return `नमस्ते${namePart}, ${timeGreet}`;
+              }
+              const timeGreet = hour < 12 ? 'સુપ્રભાત' : hour < 17 ? 'શુભ બપોર' : 'શુભ સાંજ';
+              return `નમસ્તે${namePart}, ${timeGreet}`;
+            })()}
           </h1>
 
           {/* Date with dropdown indicator */}
