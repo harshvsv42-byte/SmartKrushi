@@ -229,6 +229,49 @@ const MobileHeader = ({
             <Mic className="w-4 h-4" />
           </button>
         </div>
+
+        {/* Live City / District Search Dropdown */}
+        {searchQuery.trim().length > 0 && (
+          <div className="absolute left-0 right-0 mt-1.5 bg-white rounded-2xl shadow-xl border border-gray-200 max-h-60 overflow-y-auto z-50 text-gray-900">
+            {(() => {
+              const q = searchQuery.trim().toLowerCase();
+              const matches = (districtsList || []).filter((d) => {
+                const nameEn = (d.district_name || d.name || '').toLowerCase();
+                const nameGu = translateLocation(d.district_name || d.name || '', 'gu').toLowerCase();
+                const nameHi = translateLocation(d.district_name || d.name || '', 'hi').toLowerCase();
+                return nameEn.includes(q) || nameGu.includes(q) || nameHi.includes(q);
+              });
+              if (matches.length === 0) {
+                return (
+                  <div className="px-4 py-3 text-[13px] text-gray-500 text-center">
+                    {i18n.language === 'gu' ? 'કોઈ શહેર / જિલ્લો મળ્યો નથી' : 'No matching city / district found'}
+                  </div>
+                );
+              }
+              return matches.slice(0, 10).map((d) => {
+                const rawName = d.district_name || d.name;
+                return (
+                  <button
+                    key={d.id || rawName}
+                    type="button"
+                    onClick={() => {
+                      if (onSelectDistrict) onSelectDistrict(d);
+                      setSearchQuery('');
+                      if (onSearch) onSearch('');
+                    }}
+                    className="w-full text-left px-4 py-2.5 text-[13px] font-semibold hover:bg-emerald-50 flex items-center justify-between border-b border-gray-100 last:border-b-0 cursor-pointer"
+                  >
+                    <span className="flex items-center gap-2 text-gray-800">
+                      <MapPin className="w-3.5 h-3.5 text-[#0B5D34]" />
+                      {translateLocation(rawName, i18n.language)}
+                    </span>
+                    <span className="text-[11px] text-gray-400">{rawName}</span>
+                  </button>
+                );
+              });
+            })()}
+          </div>
+        )}
       </div>
 
       {/* District Selector Modal (portaled to body so it always sits above WeatherCard & navbar) */}
