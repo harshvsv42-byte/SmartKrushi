@@ -31,7 +31,7 @@ const MobileWeatherCard = ({ weather, districtName = 'Ahmedabad', isLoading = fa
   return (
     <div
       onClick={handleClick}
-      className="relative -mt-6 mx-4 z-20 cursor-pointer active:scale-[0.99] transition-transform"
+      className="relative mt-3 mx-4 z-20 cursor-pointer active:scale-[0.99] transition-transform"
       role="button"
       tabIndex={0}
       title="હવામાન વિગતો જુઓ (Click for Weather Details)"
