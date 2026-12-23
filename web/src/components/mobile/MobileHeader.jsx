@@ -81,7 +81,7 @@ const MobileHeader = ({
   };
 
   return (
-    <header className="bg-[#0B5D34] text-white pt-4 pb-10 px-5 rounded-b-[32px] relative z-10 transition-colors shadow-sm">
+    <header className="bg-[#0B5D34] text-white pt-4 pb-10 px-5 rounded-b-[32px] relative z-30 transition-colors shadow-sm">
       
       {/* Brand & Greeting Row */}
       <div className="flex items-center justify-between pb-2 mb-2 border-b border-white/10">
